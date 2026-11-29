@@ -10,6 +10,15 @@
  },
  {
   "source": "TechJunkie",
+  "link": "https://www.techjunkie.com/how-to-test-a-monitors-refresh-rate-and-response-time/",
+  "pubDate": "Fri, 27 Nov 2026 13:00:00 +0000",
+  "title_orig": "How to Test a Monitor’s Refresh Rate and Response Time",
+  "title_ko": "모니터의 새로 고침 빈도와 응답 시간을 테스트하는 방법",
+  "summary_ko": "대부분의 모니터는 제조업체의 사양 및 광고에 새로 고침 빈도와 응답 시간을 눈에 띄게 표시합니다. 모니터가 제대로 작동하는지 확인하기 위해 모니터 새로 고침 빈도와 응답 시간 통계를 테스트하는 방법은 다음과 같습니다. 120Hz는 모니터가 초당 120번 화면을 새로 고칠 수 있다는 의미입니다.",
+  "feed": "https://www.techjunkie.com/feed/"
+ },
+ {
+  "source": "TechJunkie",
   "link": "https://www.techjunkie.com/best-ai-video-editors/",
   "pubDate": "Thu, 26 Nov 2026 19:30:52 +0000",
   "title_orig": "Best AI Video Editors in 2026: Comparing Editing Tools for Professional Creators",
@@ -1789,14 +1798,5 @@
   "title_ko": "말이 정렬되지 않는 펜 정렬",
   "summary_ko": "요전날, 문화의 날에 직장에서 펜을 가지고 돌아와서, 자실의 펜과 함께 정리를 해 보았습니다. 한때는 요시츠네와 오다 노부나가가 했다고 말해지는 【마모리】(무가가 군마를 모아, 그 우열이나 조련의 상황, 장비를 검분한 전통적인 행사). 볼펜으로 재현했다고 말하면 어색합니다만, 우선 나란히 해 보았습니다.",
   "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "Naver",
-  "link": "https://blog.naver.com/dbs828/224468635562?fromRss=true&trackingCode=rss",
-  "pubDate": "Sat, 07 Nov 2026 22:34:45 +0900",
-  "title_orig": "영어유치원 준비 ③ 프랜시스파커 입학설명회 후기",
-  "title_ko": "영어유치원 준비 ③ 프랜시스파커 입학설명회 후기",
-  "summary_ko": "영어유치원 입학을 준비하면서 여러 곳의 설명회를 다녀보고 있다. 영어유치원을 알아보면서 중요하게 생각했던 건 단순히 영어 노출 시간이 아니라 커리큘럼이 얼마나 체계적으로 구성되어 있는지였다. 교원에서 운영하는 프랜시스파커 프랜시스파커는 교원그룹 계열사인 교원위즈에서 운영하는 영어교육 브랜드다.",
-  "feed": "https://rss.blog.naver.com/dbs828.xml"
  }
 ]
