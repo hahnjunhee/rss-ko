@@ -9,11 +9,29 @@
   "feed": "https://zapier.com/blog/feeds/latest/"
  },
  {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/software-factory-every-engineer",
+  "pubDate": "Mon, 30 Nov 2026 05:00:00 +0000",
+  "title_orig": "What happens when every engineer on the team runs their own software factory",
+  "title_ko": "팀의 모든 엔지니어가 자신의 소프트웨어 공장을 운영하면 어떻게 될까요?",
+  "summary_ko": "이번 주에 우리 엔지니어 중 한 명이 디자이너의 프로토타입 브랜치와 엔지니어링 핸드오프 문서를 소프트웨어 공장에 전달하고 다시 일상으로 돌아갔습니다. 약 2시간 후 팀은 단일 기능 플래그 뒤에 16개의 스택 초안 병합 요청과 19개의 공개 디자인 질문이 나열된 페이지를 갖게 되었습니다. 디자이너는 해당 페이지에 댓글만 남기는 것만으로도 2시간도 채 되지 않아 19개를 모두 답변했습니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
   "source": "Shtelo",
   "link": "https://me.shtelo.org/2026/11/week-1125/",
   "pubDate": "Sun, 29 Nov 2026 15:00:00 +0000",
   "title_orig": "11월 4주차 회고: 환경 2026-11-30",
   "title_ko": "11월 4주차 회고: 환경 2026-11-30",
+  "summary_ko": "(피드에 본문이 없어 제목만 번역했습니다)",
+  "feed": "https://my-claude.hahnjunhee.workers.dev/rssmaker/feed?url=https%3A%2F%2Fme.shtelo.org%2F"
+ },
+ {
+  "source": "Shtelo",
+  "link": "https://me.shtelo.org/2026/11/after-furstclass/",
+  "pubDate": "Sun, 29 Nov 2026 15:00:00 +0000",
+  "title_orig": "퍼스트클래스 후기 2026-11-30",
+  "title_ko": "퍼스트클래스 후기 2026-11-30",
   "summary_ko": "(피드에 본문이 없어 제목만 번역했습니다)",
   "feed": "https://my-claude.hahnjunhee.workers.dev/rssmaker/feed?url=https%3A%2F%2Fme.shtelo.org%2F"
  },
@@ -1780,23 +1798,5 @@
   "title_ko": "주디 실 \"속죄의 싱어 송 라이터\"를 보며",
   "summary_ko": "뮤지션, '주디 실'씨의 생애를 그린 다큐멘터리 영화입니다. CD의 라이너 노츠에는, 35세로 죽은 그녀의 파란이 가득한 인생이 소개되고 있어, 매우 그런 장절한 인생을 보낸 사람이 만든 곡이라고는 생각되지 않는, 맑은 멜로디와, 천사와 같은 가성에, 애절함과 치유를 느끼고 있었습니다. 그런 중에서도 음악을 만나고, 가스펠이나 포크송, 컨트리, 그리고 클래식과 같은 음악을 만들어, 그 재능이 인정되어 레코드를 내는 데 이르러, 행복했던 적도 있었다고 알고, 구원받은 기분이 되었습니다.",
   "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "note",
-  "link": "https://note.com/gadgetmitchy/n/n6ab1004d6d27",
-  "pubDate": "Sun, 08 Nov 2026 01:48:58 +0900",
-  "title_orig": "僕らはなぜ、わざわざカメラで写真を撮るのか。",
-  "title_ko": "우리는 왜 일부러 카메라로 사진을 찍을까.",
-  "summary_ko": "지금의 스마트폰은 정말 예쁜 사진을 찍을 수 있죠. 일상의 기록이라는 의미에서는 스마트폰만큼 편리한 카메라는 없다고 생각합니다. 특히 밝은 곳에서는 스마트폰과 전용 카메라의 사진을 나란히 해도 확실히 보면 큰 차이를 모르는 경우가 있습니다.",
-  "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "Shtelo",
-  "link": "https://me.shtelo.org/2026/11/week-1104/",
-  "pubDate": "Sat, 07 Nov 2026 15:00:00 +0000",
-  "title_orig": "11월 1주차 회고: 설계 2026-11-08",
-  "title_ko": "11월 1주차 회고: 설계 2026-11-08",
-  "summary_ko": "(피드에 본문이 없어 제목만 번역했습니다)",
-  "feed": "https://my-claude.hahnjunhee.workers.dev/rssmaker/feed?url=https%3A%2F%2Fme.shtelo.org%2F"
  }
 ]
