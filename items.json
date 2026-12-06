@@ -18,6 +18,15 @@
   "feed": "https://www.techjunkie.com/feed/"
  },
  {
+  "source": "Shtelo",
+  "link": "https://me.shtelo.org/2026/12/week-1202/",
+  "pubDate": "Sat, 05 Dec 2026 15:00:00 +0000",
+  "title_orig": "12월 1주차 회고: 연결 2026-12-06",
+  "title_ko": "12월 1주차 회고: 연결 2026-12-06",
+  "summary_ko": "(피드에 본문이 없어 제목만 번역했습니다)",
+  "feed": "https://my-claude.hahnjunhee.workers.dev/rssmaker/feed?url=https%3A%2F%2Fme.shtelo.org%2F"
+ },
+ {
   "source": "Zapier",
   "link": "https://zapier.com/blog/best-url-shorteners",
   "pubDate": "Fri, 04 Dec 2026 06:00:00 +0000",
@@ -338,6 +347,15 @@
   "pubDate": "Sun, 29 Nov 2026 15:00:00 +0000",
   "title_orig": "퍼스트클래스 후기 2026-11-30",
   "title_ko": "퍼스트클래스 후기 2026-11-30",
+  "summary_ko": "(피드에 본문이 없어 제목만 번역했습니다)",
+  "feed": "https://my-claude.hahnjunhee.workers.dev/rssmaker/feed?url=https%3A%2F%2Fme.shtelo.org%2F"
+ },
+ {
+  "source": "Shtelo",
+  "link": "https://me.shtelo.org/2026/11/person-of-the-month/",
+  "pubDate": "Sun, 29 Nov 2026 15:00:00 +0000",
+  "title_orig": "2026년 11월의 인물: 친누나 2026-11-30",
+  "title_ko": "2026년 11월의 인물: 친누나 2026-11-30",
   "summary_ko": "(피드에 본문이 없어 제목만 번역했습니다)",
   "feed": "https://my-claude.hahnjunhee.workers.dev/rssmaker/feed?url=https%3A%2F%2Fme.shtelo.org%2F"
  },
@@ -1779,24 +1797,6 @@
   "title_orig": "【ほぼ自炊しない私の自炊】全部入れるだけ！ガラス鍋で作る麻辣豆乳ひとり鍋",
   "title_ko": "【거의 자취하지 않는 나의 자취】 전부 넣을 뿐! 유리 냄비로 만드는 마마 두유 혼자 냄비",
   "summary_ko": "자취를 거의하지 않는 심바 엄마입니다. 그런 내가 최근 만들고 있는 마마 두유의 혼자 냄비. 투명 유리 냄비로 만들었던 곳, \"레시피가 알고 싶다!",
-  "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "Shtelo",
-  "link": "https://me.shtelo.org/2026/11/week-1111/",
-  "pubDate": "Sat, 14 Nov 2026 15:00:00 +0000",
-  "title_orig": "11월 2주차 회고: 관계 2026-11-15",
-  "title_ko": "11월 2주차 회고: 관계 2026-11-15",
-  "summary_ko": "(피드에 본문이 없어 제목만 번역했습니다)",
-  "feed": "https://my-claude.hahnjunhee.workers.dev/rssmaker/feed?url=https%3A%2F%2Fme.shtelo.org%2F"
- },
- {
-  "source": "note",
-  "link": "https://note.com/aoyamaan_h1/n/n5a12baee7a64",
-  "pubDate": "Sat, 14 Nov 2026 23:38:08 +0900",
-  "title_orig": "\"未完成の青\"を迎えて優勝した私の話",
-  "title_ko": "\"미완성의 파랑\"을 맞아 우승한 내 이야기",
-  "summary_ko": "PLOTTER limited edition이 2026/11/11에 발매되었습니다. 인스타라이브에서 갑자기 발표된 푸에블로의 한정 BOX, 2025년은 레드 브라운이었습니다. 게다가 ‘미완성의 파랑’이라는 세련된 이름까지 붙어 있는 이 칼라를, 나 aoyamaan이 맞이할 수 없는 것이 없다.",
   "feed": "https://note.com/recommend/rss"
  }
 ]
