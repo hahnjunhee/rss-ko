@@ -19,6 +19,60 @@
  },
  {
   "source": "Zapier",
+  "link": "https://zapier.com/blog/pipedream-alternatives",
+  "pubDate": "Mon, 07 Dec 2026 06:00:00 +0000",
+  "title_orig": "The 6 best Pipedream alternatives in 2027",
+  "title_ko": "2027년 최고의 Pipedream 대안 6가지",
+  "summary_ko": "Pipedream의 워크플로 빌더인 Pipedream Workflows는 2027년 3월 31일에 종료됩니다. 그러나 내장형 통합 SDK인 Pipedream Connect는 영향을 받지 않습니다. 따라서 여기 계시다면 아마도 마감일 전에 전환할 수 있는 워크플로 빌더 또는 처음부터 OAuth 인프라를 구축하지 않고도 사용자가 자신의 계정을 연결할 수 있도록 자신의 제품에 넣을 수 있는 내장 SDK 중 하나를 찾고 있을 것입니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/behind-the-scenes-automationbench-1-5",
+  "pubDate": "Mon, 07 Dec 2026 06:00:00 +0000",
+  "title_orig": "Behind the scenes on AutomationBench 1.5",
+  "title_ko": "AutomationBench 1.5의 비하인드 스토리",
+  "summary_ko": "오늘 우리는 AutomationBench의 업데이트 버전인 AutomationBench 1.5를 출시하게 되어 기쁘게 생각합니다. AutomationBench는 100개 이상의 모델을 벤치마킹했으며 Anthropic, OpenAI, Google DeepMind 등의 모델 카드에 포함되어 있으며 인공 분석의 지능 지수에 포함된 주요 벤치마크입니다. 마찬가지로 중요한 것은 AutomationBench 결과가 모델 환경(성능의 최전선, 최고의 가치가 있는 모델, 모드가 어디인지)을 이해하려는 Zapier 고객에게 도움이 되었습니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/introducing-automationbench-1-5",
+  "pubDate": "Mon, 07 Dec 2026 06:00:00 +0000",
+  "title_orig": "Introducing AutomationBench 1.5: which AI models can you actually rely on?",
+  "title_ko": "AutomationBench 1.5 소개: 실제로 신뢰할 수 있는 AI 모델은 무엇입니까?",
+  "summary_ko": "AI를 사용하는 모든 비즈니스는 결국 동일한 질문에 직면하게 됩니다. 어떤 모델을, 무엇을 위해 사용해야 합니까? 리더보드는 어떤 모델이 가장 높은 점수를 받았는지 알려줍니다. 당신이 알아야 할 것은 화요일 오전 2시에 아무도 보지 않고 500번째 실행에서 작업을 제대로 수행하는지 여부입니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/best-ai-app-builder",
+  "pubDate": "Mon, 07 Dec 2026 06:00:00 +0000",
+  "title_orig": "The 5 best AI app builders in 2026",
+  "title_ko": "2026년 최고의 AI 앱 빌더 5개",
+  "summary_ko": "코드가 없는 경우에도 새 앱을 구축하는 데는 많은 시간이 걸릴 수 있습니다. AI는 여기서 두 가지 방식으로 도움을 줍니다. 첫 번째는 프롬프트를 초안 앱으로 전환하여 설정 속도를 높이는 것입니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/best-no-code-app-builder",
+  "pubDate": "Mon, 07 Dec 2026 06:00:00 +0000",
+  "title_orig": "The 5 best no-code app builders in 2027",
+  "title_ko": "2027년 최고의 노코드 앱 빌더 5개",
+  "summary_ko": "AI 코딩 에이전트를 사용하고 있으며 프로토타입이 미리보기 창에서 잘 작동하고 있습니다. 하루나 이틀 동안은 모든 것이 괜찮았지만 문제가 발생하기 시작했습니다. 사용자가 손상된 기능과 투박한 앱 동작을 보고합니다. 따라서 Lovable 또는 Cursor로 돌아가서 버그 수정을 요청하고 동기를 부여하는 \"실수 없음!\"을 추가합니다. 프롬프트 끝까지.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/best-ai-image-generator",
+  "pubDate": "Mon, 07 Dec 2026 06:00:00 +0000",
+  "title_orig": "The 6 best AI image generators in 2027",
+  "title_ko": "2027년 최고의 AI 이미지 생성기 6개",
+  "summary_ko": "AI 이미지 생성기는 지난 몇 년 동안 폭풍을 일으키고 있습니다. 이 즐거움에 동참하고 싶거나 비즈니스 워크플로에 AI 기반 기능을 추가하고 싶다면 이 목록에 있는 앱이 여러분이 원하는 것을 제공할 것입니다. AI 이미지에 대해 글을 써왔습니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
   "link": "https://zapier.com/blog/enterprise-workflow-automation",
   "pubDate": "Mon, 07 Dec 2026 05:00:00 +0000",
   "title_orig": "The 8 best enterprise workflow automation platforms in 2027",
@@ -43,6 +97,15 @@
   "title_ko": "12월 1주차 회고: 연결 2026-12-06",
   "summary_ko": "(피드에 본문이 없어 제목만 번역했습니다)",
   "feed": "https://my-claude.hahnjunhee.workers.dev/rssmaker/feed?url=https%3A%2F%2Fme.shtelo.org%2F"
+ },
+ {
+  "source": "TechJunkie",
+  "link": "https://www.techjunkie.com/how-to-split-a-large-file-into-smaller-parts-on-windows/",
+  "pubDate": "Fri, 04 Dec 2026 13:00:00 +0000",
+  "title_orig": "How to Split a Large File Into Smaller Parts on Windows",
+  "title_ko": "Windows에서 큰 파일을 더 작은 부분으로 분할하는 방법",
+  "summary_ko": "누군가에게 파일을 보내야 했는데 파일이 너무 크다는 것을 알게 된 적이 있다면 얼마나 실망스러울 수 있는지 아실 것입니다. 때로는 귀하나 귀하의 수신자가 공유 드라이브나 기타 파일 공유 서비스에 등록할 필요가 없는 빠른 솔루션이 필요할 때가 있습니다. 파일을 DVD와 같은 물리적 미디어에 저장하려고 합니다.",
+  "feed": "https://www.techjunkie.com/feed/"
  },
  {
   "source": "Zapier",
@@ -1734,69 +1797,6 @@
   "title_orig": "旅する風景写真家　星野佑佳さんが捉えた奇跡の一瞬　「大地が育む季節の息吹」【日本気象協会2027年カレンダーコラボ企画】",
   "title_ko": "여행하는 풍경 사진가 호시노 유카씨가 포착한 기적의 한순간 「대지가 자라는 계절의 숨결」【일본 기상 협회 2027년 캘린더 콜라보레이션 기획】",
   "summary_ko": "일본 기상 협회는 「Harmonability～자연계와 조화를 이룬 사회의 창생～」를 메시지로, 풍경 사진가로서 활약되고 있는, 호시노 유카씨에게 제공해 주신 사진을 게재한 오리지날 캘린더를 제작하고 있습니다(미안해, 비매품입니다). 사계절의 풍경에 자연의 숨결을 느끼고 싶다는 생각을 담아 타이틀을 붙였습니다. 호시노 씨의 멋진 사진 캘린더는 2027년에 7년째의 대처가 됩니다.",
-  "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "Or",
-  "link": "https://news.kicpa.or.kr/news/articleView.html?idxno=4306",
-  "pubDate": "Mon, 16 Nov 2026 10:07:07 +0900",
-  "title_orig": "“엑셀·PPT ESG 업무, AI로 통합” 삼일PwC 지속가능성 솔루션 공개",
-  "title_ko": "“엑셀·PPT ESG 업무, AI로 통합” 삼일PwC 지속가능성 솔루션 공개",
-  "summary_ko": "기업의 지속가능성 공시 대응이 본격화되면서 ESG 데이터 관리 체계의 고도화가 새로운 경영 과제로 떠오르고 있다. 삼일PwC(총괄대표 윤훈수)는 지난 12일 서울 용산구 본사 17층 세종홀에서 기업 ESG 실무 담당자와 관계자를 대상으로 ‘지속가능성 통합 솔루션 설명회’를 개최했다고 13일 밝혔다. 이진규 삼일PwC 파트너가 지난 12일 열린 ‘지속가능성 통합 솔루션 설명회’에서 인사말을 하고 있다 첫 번째 세션에서는 심재경 삼일PwC 파트너가 지속가능성 솔루션(Sustainability Solution)의 구조와 주요 기능을 소개했다.",
-  "feed": "https://cdn.news.kicpa.or.kr/rss/gn_rss_allArticle.xml"
- },
- {
-  "source": "note",
-  "link": "https://note.com/kon_yu/n/n5bf7289d3e9f",
-  "pubDate": "Mon, 16 Nov 2026 09:32:44 +0900",
-  "title_orig": "札幌と二拠点生活してた",
-  "title_ko": "삿포로와 2 거점 생활하고 있었다",
-  "summary_ko": "2년간 계속해 온 수도권의 자택과 삿포로와 2거점 생활에 단락을 두고, 이번에 삿포로의 방을 해약해 왔다. 프리랜서의 소프트웨어 엔지니어로서 리모트 워크를 하면서, 태어난 고향인 삿포로에 자신 전용의 거점을 가지는 생활은 상상 이상으로 쾌적했다. 앞으로 2거점 생활을 검토하고 있는 사람이나, 지방에서의 방 찾기·스마트 홈화에 흥미가 있는 사람을 향해, 방을 빌린 동기로부터 인프라 구축의 수법, 리얼한 수지, 그리고 철퇴를 결정한 이유까지를 구조적으로 되돌아 본다.",
-  "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "note",
-  "link": "https://note.com/shimpachi88/n/ned6bbba40ead",
-  "pubDate": "Mon, 16 Nov 2026 09:23:58 +0900",
-  "title_orig": "呪いから解放される道具を作りました",
-  "title_ko": "저주에서 해방되는 도구를 만들었습니다.",
-  "summary_ko": "직장에서 수수하게, 귀찮은 일이 있네요! 어떤 작업인가라고 하면, 책의 장정을 입고할 때의 데이터의 상태는 이런 느낌입니다만(샘플용으로 바코드등은 뽑았습니다), 여러분이 어떻게 하고 있는지 모릅니다만, 저는 그렇게 매회 만들고 있었습니다.",
-  "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "note",
-  "link": "https://note.com/nagam/n/nb2966e386811",
-  "pubDate": "Mon, 16 Nov 2026 08:03:50 +0900",
-  "title_orig": "AIをアウトカムに繋げる、マネジメントスキルブック",
-  "title_ko": "AI를 결과로 연결하는 관리 스킬북",
-  "summary_ko": "Ch.1 AI는, 필요한가? 그리고 눈치채면, 어느 하나 실무로 도움이 되는 것은 없고, 모두 잔해가 되어 있었습니다. 극단적이지만 일시 진심으로 그렇게 생각했습니다.",
-  "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "note",
-  "link": "https://note.com/qzqrnl/n/nb419c0b077cd",
-  "pubDate": "Mon, 16 Nov 2026 08:00:00 +0900",
-  "title_orig": "本をつくるという喜び",
-  "title_ko": "책을 만드는 기쁨",
-  "summary_ko": "이 3개월 정도 동안 심혈을 쏟아낸 첫 ZINE '아름다움을 찾는' 문장 프리에서 첫 피로가 무사히 끝나고, ZINE이 겨우 '나(들)의 것'에서 '독자의 것'이 되었다. 지금 무렵, 누군가의 손 속에서 페이지가 넘겨져, 한 권 한 권이 독자와 새로운 세계를 만들고 있다고 생각하면, 왠지 매우 이상한 생각이 든다. 처음으로 종이의 책으로 해보고 알았던 것은, 책을 만든다는 것은 「문장을 쓴다」 이외의 일이 상상 이상으로 많다고 하는 것.",
-  "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "note",
-  "link": "https://note.com/naname270koba/n/n899fcfdab46d",
-  "pubDate": "Sun, 15 Nov 2026 23:24:37 +0900",
-  "title_orig": "うごけメモ帳！",
-  "title_ko": "우고케 메모장!",
-  "summary_ko": "자신이 보지 못했을 무렵의 엔터 연예인의 재료를 왠지 알고 있는 것은, 우고 메모 속의 마리오와 루이지와 가끔 요시가 그것을 말하고 있었기 때문에. 『우고 메모장』 통칭 우고 메모는, DS로 파라파라 만화와 같은 것이 만들 수 있는 무료 게임. 나는 DSi는 가지고 있지 않았기 때문에, 3DS가 되어 등장한 '굉장히 메모장 3D'로부터의 교제이다.",
-  "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "note",
-  "link": "https://note.com/yokozawaa/n/na9397db79a53",
-  "pubDate": "Sun, 15 Nov 2026 22:37:29 +0900",
-  "title_orig": "デザインうまくいかない時、どうしてる？（よこざわ編）",
-  "title_ko": "디자인이 잘되지 않을 때, 어떻습니까? (요코자와편)",
-  "summary_ko": "디자인 작업을하고 있습니다. 표현을 설계하는 의미에서의 디자인, 컨셉이나 정보 설계로부터 표현까지 일관된 디자인, 어느쪽의 어사인도 받아들이고 있습니다. SNS라면, 귀엽다~ 기쁘다~즐거운~최고~(말하지 않는다)라는 인상을 갖고 있을 것 같습니다만, 확실히 잘 되지 않을 때가 있습니다.",
   "feed": "https://note.com/recommend/rss"
  }
 ]
