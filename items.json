@@ -10,6 +10,15 @@
  },
  {
   "source": "Zapier",
+  "link": "https://zapier.com/blog/fine-living-group-next-gen-zaps",
+  "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
+  "title_orig": "Inside the FLG AI Lab: how The Fine Living Group closed its open loops with Zapier",
+  "title_ko": "FLG AI Lab 내부: The Fine Living Group이 Zapier를 통해 개방형 루프를 마감한 방법",
+  "summary_ko": "Jon Lahey는 22년 동안 부동산 업계에 종사해 왔습니다. 그 중 13개를 위해 그는 2021년부터 eXp Realty와 함께해온 메릴랜드 주 록빌의 팀인 The Fine Living Group을 운영하고 있습니다. 요즘 이 팀은 대부분의 부동산 팀이 가지고 있지 않은 자체 FLG AI Lab도 운영하고 있습니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
   "link": "https://zapier.com/blog/linkedin-banner-ideas",
   "pubDate": "Wed, 09 Dec 2026 13:00:00 +0000",
   "title_orig": "16 best LinkedIn banner ideas and examples",
@@ -1788,15 +1797,6 @@
   "title_orig": "Popular ways to automate Microsoft Outlook",
   "title_ko": "Microsoft Outlook을 자동화하는 인기 있는 방법",
   "summary_ko": "회사에서 Microsoft Outlook을 사용하여 전자 메일과 일정 응용 프로그램을 모두 관리한다면 아마도 Microsoft 생태계에서 상당한 시간을 보낼 것입니다. 하지만 나머지 기술 스택은 어떻습니까? 어떤 앱을 사용하든 Outlook에 연결할 수 있는 안정적인 방법이 필요합니다. 그래야 비즈니스에 중요한 작업을 자동화하여 시간을 절약하고 우선 순위가 높은 작업을 더 많이 수행할 수 있습니다.",
-  "feed": "https://zapier.com/blog/feeds/latest/"
- },
- {
-  "source": "Zapier",
-  "link": "https://zapier.com/blog/automate-facebook-conversion-api-with-zapier",
-  "pubDate": "Mon, 16 Nov 2026 07:00:00 +0000",
-  "title_orig": "5 ways to automate Meta's Conversions API tool with Zapier",
-  "title_ko": "Zapier를 사용하여 Meta의 전환 API 도구를 자동화하는 5가지 방법",
-  "summary_ko": "트레일 러닝화를 한 번 검색하면 피드, 앱, 이메일까지 모든 곳에 갑자기 표시됩니다. 하지만 마케팅 담당자에게 이는 직장에서의 스마트 데이터일 뿐입니다. 모든 구매, 가입 또는 웹 세미나 등록은 신호이며, 이러한 신호를 Meta에 다시 공급하면 효과적인 것을 두 배로 늘리고 그렇지 않은 것을 줄이는 데 도움이 됩니다.",
   "feed": "https://zapier.com/blog/feeds/latest/"
  }
 ]
