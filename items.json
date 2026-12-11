@@ -10,6 +10,42 @@
  },
  {
   "source": "Zapier",
+  "link": "https://zapier.com/blog/best-ai-video-generator",
+  "pubDate": "Thu, 10 Dec 2026 06:00:00 +0000",
+  "title_orig": "The 16 best AI video generators in 2026",
+  "title_ko": "2026년 최고의 AI 비디오 생성기 16개",
+  "summary_ko": "좋은 영상을 제작하는 것은 아닙니다. 현재 모든 것과 마찬가지로 AI에는 아이디어를 MP4로 전환하는 데 걸리는 시간을 단축할 수 있는 몇 가지 솔루션이 있습니다. 저는 비디오 제작을 위한 최고의 AI 도구를 찾아다녔고, 알고 보니 이미 놀라운 옵션이 엄청나게 많이 있습니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/best-ai-website-builder",
+  "pubDate": "Thu, 10 Dec 2026 06:00:00 +0000",
+  "title_orig": "The 3 best AI website builders in 2026",
+  "title_ko": "2026년 최고의 AI 웹사이트 빌더 3개",
+  "summary_ko": "Lovable과 같은 Vibe 코딩 도구와 Codex 및 Claude Code와 같은 AI 코딩 에이전트는 구축 개념을 완전히 바꿔 놓았습니다. 이제 몇 가지 텍스트 프롬프트에서 웹 앱을 만들 수 있으므로 웹 사이트에서도 동일한 작업을 수행할 수 있습니까? AI 웹사이트 빌더는 사이트 디자인부터 콘텐츠 생성, 적절한 페이지 구성, 온라인 제공까지 모든 과정을 간소화할 수 있다는 주장입니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/best-ai-writing-generator",
+  "pubDate": "Thu, 10 Dec 2026 05:00:00 +0000",
+  "title_orig": "The best AI writing generators in 2027",
+  "title_ko": "2027년 최고의 AI 글쓰기 생성기",
+  "summary_ko": "거의 모든 최신 AI 도구는 글쓰기를 생성할 수 있습니다. 이것이 바로 우리가 AI 도구와 소통하는 방식입니다. 그래서 저는 여러분의 생각을 일관된 텍스트로 바꾸는 전체 과정을 더 쉽게 만들어주는 최고의 AI 글쓰기 생성기를 살펴보겠습니다. GPT-3.5가 나오자 수십 개의 AI 전용 글쓰기 앱이 등장했다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/gemini-nano-banana",
+  "pubDate": "Thu, 10 Dec 2026 05:00:00 +0000",
+  "title_orig": "What is Nano Banana? Google's image generation and editing model",
+  "title_ko": "나노바나나란? Google의 이미지 생성 및 편집 모델",
+  "summary_ko": "생성적 AI는 악몽 같은 이미지와 외계인 같은 철자 오류가 발생하던 초기부터 많은 발전을 이루었습니다. (죄송합니다.) 많은 AI 이미지 모델이 상황을 훨씬 더 인상적으로 만들었고 Google의 Nano Banana 모델이 가장 많이 화제를 모았습니다. 원본인 Gemini 2.5 플래시 이미지(AI 사람들 때문에 나노바나나라고도 함)는 2025년에 큰 반향을 일으켰고 최신 버전은 Nano Banana 3입니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
   "link": "https://zapier.com/blog/fine-living-group-next-gen-zaps",
   "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
   "title_orig": "Inside the FLG AI Lab: how The Fine Living Group closed its open loops with Zapier",
@@ -1761,42 +1797,6 @@
   "title_orig": "Your spreadsheet automation playbook",
   "title_ko": "스프레드시트 자동화 플레이북",
   "summary_ko": "최초로 발명된 스프레드시트 도구는 대중에게 너무나 설득력 있는 아이디어였기 때문에 사람들은 단지 사용해 보기 위해 이 도구가 설치된 컴퓨터를 구입하는 경우가 많았습니다. (그 당시는 1979년이었기 때문에 컴퓨터가 널리 보급된 것은 아니었습니다.) 싫어하든 좋아하든 스프레드시트는 대부분의 비즈니스 운영에서 여전히 초석으로 남아 있습니다. 하지만 다른 앱에서 스프레드시트로 정보를 수동으로 이동한다고 해서 프로세스를 확장하고 팀과 회사의 업무에 미치는 영향을 높일 수는 없습니다.",
-  "feed": "https://zapier.com/blog/feeds/latest/"
- },
- {
-  "source": "Zapier",
-  "link": "https://zapier.com/blog/sms-messaging-automation",
-  "pubDate": "Mon, 16 Nov 2026 08:00:00 +0000",
-  "title_orig": "Guide to SMS automation",
-  "title_ko": "SMS 자동화 안내",
-  "summary_ko": "리드를 참여시키거나, 양식 제출에 대한 후속 조치를 취하거나, 중요한 알림을 보내거나, 문자 메시지는 혼잡한 이메일 받은 편지함의 소음을 차단하고 청중에게 즉각적이고 안정적으로 다가갈 수 있는 방법을 제공합니다. 그러나 비즈니스를 확장하려는 경우 이러한 메시지를 수동으로 관리하는 것은 현명한 계획이 아닙니다. 자동화가 들어오는 곳입니다.",
-  "feed": "https://zapier.com/blog/feeds/latest/"
- },
- {
-  "source": "Zapier",
-  "link": "https://zapier.com/blog/keep-up-with-reddit",
-  "pubDate": "Mon, 16 Nov 2026 08:00:00 +0000",
-  "title_orig": "4 Reddit automation ideas",
-  "title_ko": "4 Reddit 자동화 아이디어",
-  "summary_ko": "복잡한 Minecraft 빌드에 대한 논의, 해당 지역의 잔디 관리 서비스 추천, 모호한 과학 이론에 대한 심층 분석 등 모든 작업을 수행할 수 있는 곳이 Reddit 외에 또 어디입니까? Reddit은 개인 용도로 매우 인기 있는 플랫폼일 뿐만 아니라 브랜드를 마케팅하는 좋은 방법으로 빠르게 자리잡고 있습니다. Reddit을 재미로 사용하든 비즈니스로 사용하든 상관없습니다.",
-  "feed": "https://zapier.com/blog/feeds/latest/"
- },
- {
-  "source": "Zapier",
-  "link": "https://zapier.com/blog/best-automations-for-slack",
-  "pubDate": "Mon, 16 Nov 2026 08:00:00 +0000",
-  "title_orig": "7 Slack automation ideas",
-  "title_ko": "7가지 Slack 자동화 아이디어",
-  "summary_ko": "Slack은 팀을 조정하고, 프로젝트에 대해 교차 협업하고, 비즈니스에 대한 정보를 실시간으로 찾을 수 있는 좋은 방법입니다. Slack이 때때로 주의를 산만하게 하지 않는다는 의미는 아닙니다. 소음 속에서 길을 잃을 수 있는 팀원의 일상적인 요청부터 주의 깊게 읽는 데 시간이 걸리는 중요한 회사 공지 사항까지 Slack에는 많은 일이 있을 수 있습니다.",
-  "feed": "https://zapier.com/blog/feeds/latest/"
- },
- {
-  "source": "Zapier",
-  "link": "https://zapier.com/blog/automate-microsoft-outlook-email-with-zapier",
-  "pubDate": "Mon, 16 Nov 2026 07:00:00 +0000",
-  "title_orig": "Popular ways to automate Microsoft Outlook",
-  "title_ko": "Microsoft Outlook을 자동화하는 인기 있는 방법",
-  "summary_ko": "회사에서 Microsoft Outlook을 사용하여 전자 메일과 일정 응용 프로그램을 모두 관리한다면 아마도 Microsoft 생태계에서 상당한 시간을 보낼 것입니다. 하지만 나머지 기술 스택은 어떻습니까? 어떤 앱을 사용하든 Outlook에 연결할 수 있는 안정적인 방법이 필요합니다. 그래야 비즈니스에 중요한 작업을 자동화하여 시간을 절약하고 우선 순위가 높은 작업을 더 많이 수행할 수 있습니다.",
   "feed": "https://zapier.com/blog/feeds/latest/"
  }
 ]
