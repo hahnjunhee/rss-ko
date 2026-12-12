@@ -9,6 +9,42 @@
   "feed": "https://zapier.com/blog/feeds/latest/"
  },
  {
+  "source": "Financial-cents",
+  "link": "https://financial-cents.com/resources/articles/trello-for-accounting-firms/",
+  "pubDate": "Fri, 11 Dec 2026 17:22:35 +0000",
+  "title_orig": "Trello for Accounting Firms: Is It the Right Tool?",
+  "title_ko": "회계법인을 위한 Trello: 적합한 도구인가요?",
+  "summary_ko": "Trello는 시각적 보드를 원하지만 동일한 도구에서 고객 요청, 청구 또는 보고서가 필요하지 않은 짧은 고객 목록을 가진 개인 회계사 또는 소규모 팀에 적합합니다. 비용은 최대 10명의 공동 작업자의 경우 $0, Standard의 경우 사용자당 월 $5, Premium의 경우 달력, 타임라인 및 대시보드 보기에 필요한 $10입니다. 웹, 데스크톱, 모바일 앱이 포함된 클라우드 전용이며 Workspace당 최대 10명의 공동작업자를 위한 무료 요금제입니다.",
+  "feed": "https://financial-cents.com/resources/articles/feed/"
+ },
+ {
+  "source": "Financial-cents",
+  "link": "https://financial-cents.com/resources/articles/canopy-tax-review/",
+  "pubDate": "Fri, 11 Dec 2026 12:47:53 +0000",
+  "title_orig": "Canopy Tax Review: Features, Pros and Cons, and Who It’s For",
+  "title_ko": "캐노피 세금 검토: 기능, 장단점, 대상",
+  "summary_ko": "Canopy가 최종 후보 목록에 있거나 회사에서 이미 Canopy를 운영 중이고 내년에도 여전히 적합한지 궁금하다면 이 리뷰가 적합합니다. 이 리뷰는 Canopy의 제품 및 가격 페이지와 최근 Capterra 및 G2 리뷰에서 회계사가 말한 내용을 바탕으로 작성되었습니다. 평결: Canopy는 IRS 업무 및 고객 경험을 위한 가장 강력한 옵션 중 하나입니다.",
+  "feed": "https://financial-cents.com/resources/articles/feed/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/best-email-client-for-mac",
+  "pubDate": "Fri, 11 Dec 2026 04:00:00 +0000",
+  "title_orig": "The 6 best email clients for Mac in 2027",
+  "title_ko": "2027년 Mac용 최고의 이메일 클라이언트 6선",
+  "summary_ko": "이메일은 지루하기 위한 것입니다. 대부분의 사람들은 이메일 앱을 통해 이메일을 확인하고 보낼 수 있기를 원합니다. 그들은 앱이 그들을 짜증나게 할 때만 앱을 알아차립니다. 수년 동안 일반 이메일 앱과 훌륭한 이메일 앱 사이에는 격차가 있었지만 이는 극적으로 해소되었습니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/best-ai-productivity-tools",
+  "pubDate": "Thu, 10 Dec 2026 22:00:00 +0000",
+  "title_orig": "The best AI productivity tools in 2027",
+  "title_ko": "2027년 최고의 AI 생산성 도구",
+  "summary_ko": "ChatGPT는 매년 더욱 인상적이지만 이는 가능성의 바다에 있는 하나의 앱일 뿐입니다. 나는 한동안 AI 도구를 가지고 놀았고 나와 Zapier 팀의 많은 연구와 테스트를 통해 이 목록을 계속 업데이트해 왔습니다. 이를 통해 AI 생산성이 40개가 넘습니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
   "source": "Zapier",
   "link": "https://zapier.com/blog/best-ai-video-generator",
   "pubDate": "Thu, 10 Dec 2026 06:00:00 +0000",
@@ -1762,41 +1798,5 @@
   "title_ko": "매력 케이스를 만들자!",
   "summary_ko": "처음 뵙겠습니다 분은 처음 뵙겠습니다, 그렇지 않은 분은 안녕 note를 만들려고 생각한 나름입니다. 그렇습니다, 얇은 플라스틱 봉투 1장에 싸인 크리스탈 매력을 회장에서 건네받았다",
   "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "note",
-  "link": "https://note.com/kaze_tsumugi/n/n76600a4cf0b5",
-  "pubDate": "Mon, 16 Nov 2026 20:43:45 +0900",
-  "title_orig": "『帳の向こう』へ |國分功一郎・若林正恭対談集",
-  "title_ko": "\"책 너머로\"에 |",
-  "summary_ko": "쿠니분 공이치로 씨와 오드리 와카바야시 마사히사 씨의 대담집 '장 너머'. 쿠니분 씨의 '여가와 지루함의 윤리학'은 지금 생각하면 내가 FIRE를 긍정적으로 선택할 수 있는 먼 이유 중 하나였던 것 같다. 와카바야시씨의 에세이도, 묘하게 공감할 수 있어, 옛날부터 좋아했다.",
-  "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "Kensuu",
-  "link": "https://kensuu.com/n/na7f2f4802b49",
-  "pubDate": "Mon, 16 Nov 2026 20:16:57 +0900",
-  "title_orig": "生成AIの時代にいちばん有利なのは、新聞社なのかもしれない",
-  "title_ko": "생성 AI의 시대에 가장 유리한 것은 신문사일지도 모른다",
-  "summary_ko": "안녕하세요! 전회의 기사에 이어, 신문사의 분들이 모이는 모임에서 이야기한 내용을, 슬라이드와 함께 써 갑니다. 이번은 생성 AI와 미디어의 이야기입니다.",
-  "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "note",
-  "link": "https://note.com/storyhub/n/n895966eae37e",
-  "pubDate": "Mon, 16 Nov 2026 17:31:07 +0900",
-  "title_orig": "ClaudeのSkillで、社内の誰もが同じクオリティでスライドをつくれる「デザインシステム」をつくった話",
-  "title_ko": "Claude의 Skill에서, 사내의 누구나가 같은 퀄리티로 슬라이드를 만드는 「디자인 시스템」을 만든 이야기",
-  "summary_ko": "안녕하세요, StoryHub에서 PdM 겸 디자이너를하는 mami입니다. 그 일환으로 슬라이드 디자인 시스템을 만들었습니다. 디자인 시스템 만들기는, 이 고민으로부터 시작되었습니다.",
-  "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "Zapier",
-  "link": "https://zapier.com/blog/automate-spreadsheets",
-  "pubDate": "Mon, 16 Nov 2026 08:00:00 +0000",
-  "title_orig": "Your spreadsheet automation playbook",
-  "title_ko": "스프레드시트 자동화 플레이북",
-  "summary_ko": "최초로 발명된 스프레드시트 도구는 대중에게 너무나 설득력 있는 아이디어였기 때문에 사람들은 단지 사용해 보기 위해 이 도구가 설치된 컴퓨터를 구입하는 경우가 많았습니다. (그 당시는 1979년이었기 때문에 컴퓨터가 널리 보급된 것은 아니었습니다.) 싫어하든 좋아하든 스프레드시트는 대부분의 비즈니스 운영에서 여전히 초석으로 남아 있습니다. 하지만 다른 앱에서 스프레드시트로 정보를 수동으로 이동한다고 해서 프로세스를 확장하고 팀과 회사의 업무에 미치는 영향을 높일 수는 없습니다.",
-  "feed": "https://zapier.com/blog/feeds/latest/"
  }
 ]
