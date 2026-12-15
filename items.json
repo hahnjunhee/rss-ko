@@ -9,6 +9,114 @@
   "feed": "https://zapier.com/blog/feeds/latest/"
  },
  {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/best-time-tracking-apps",
+  "pubDate": "Tue, 15 Dec 2026 11:00:00 +0000",
+  "title_orig": "The 5 best time tracking apps in 2027",
+  "title_ko": "2027년 최고의 시간 추적 앱 5개",
+  "summary_ko": "클라이언트 프로젝트 작업에 한 시간을 보냈지만 이를 추적할 타이머가 없다면 작업을 수행했습니까? (그렇게 말하죠, 그렇죠?) 저는 프리랜서로서 고객 업무부터 마케팅, 기록 보관 및 관리에 이르기까지 비즈니스의 모든 측면을 책임지고 있습니다. 나는 모든 비즈니스 작업과 클라이언트 프로젝트에 소요되는 시간을 자세히 기록해 두어 서비스 가격을 정확하게 책정하고 일정 초과 예약을 방지하는 데 도움이 됩니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/best-video-conferencing-apps",
+  "pubDate": "Tue, 15 Dec 2026 09:37:00 +0000",
+  "title_orig": "The best video conferencing software for teams in 2027",
+  "title_ko": "2027년 팀을 위한 최고의 화상 회의 소프트웨어",
+  "summary_ko": "이 시점에서 화상 회의는 그냥 '회의'라고 불러야 합니다. 이제 대면 회의는 예외입니다. 이는 원격 회사에서도 사실이고, 하이브리드 회사에서도 사실이며, 대부분 실제 사무실에서 일하는 회사에서는 점점 더 사실이 되고 있습니다. 따라서 저품질 화상 통화는 틈새 문제가 아니며 전반적인 생산성에 좋지 않습니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/gemini-canvas",
+  "pubDate": "Tue, 15 Dec 2026 05:00:00 +0000",
+  "title_orig": "Gemini Canvas: What it is and how to use it",
+  "title_ko": "Gemini Canvas: 정의 및 사용 방법",
+  "summary_ko": "저는 최근 바이브 코딩에 입문했고 Gemini Canvas가 앱을 Google 사이트 도구로 직접 보낼 수 있다는 것을 알게 되었습니다. 전체 웹사이트를 구축하지 않고도 온라인에서 무언가를 얻을 수 있는 빠른 방법인 것 같아서 한번 시도해 보았습니다. Gemini Canvas의 앱 공유 기능이 저를 매료시켰지만 제가 계속 실험하게 된 것은 하나의 콘텐츠로 얼마나 많은 일을 할 수 있는지였습니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "TechJunkie",
+  "link": "https://www.techjunkie.com/improving-and-optimizing-browser-based-games/",
+  "pubDate": "Mon, 14 Dec 2026 15:55:49 +0000",
+  "title_orig": "Improving and Optimizing Browser-Based Games",
+  "title_ko": "브라우저 기반 게임 개선 및 최적화",
+  "summary_ko": "이전 2D 웹 게임과 비교하여 최신 브라우저 게임은 일반적으로 라이브 3D 물리 기능 및 높은 프레임 속도 애니메이션과 함께 WebGL을 사용합니다. 일반적으로 지연, 프레임 건너뛰기, 대기 시간 등의 문제는 게임 자체보다는 브라우저 설정으로 인해 발생합니다. Chrome 설정 > 시스템에서 '가능한 경우 그래픽 가속 사용'을 활성화하면 브라우저가 3D WebGL 렌더링을 GPU로 오프로드할 수 있습니다.",
+  "feed": "https://www.techjunkie.com/feed/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/automate-antigravity",
+  "pubDate": "Mon, 14 Dec 2026 07:00:00 +0000",
+  "title_orig": "Google Antigravity automation: How to use Zapier with Antigravity",
+  "title_ko": "Google 반중력 자동화: 반중력과 함께 Zapier를 사용하는 방법",
+  "summary_ko": "AI 개발자의 3분의 1 이상이 공식적인 프로그래밍 배경이 없습니다. 이제 에이전트의 코딩이 쉬운 부분이기 때문입니다. Google Antigravity는 상담원이 직접 작업할 수 있도록 제작되었으며 Zapier가 연결되어 있어 편집자 외부에서 발생하는 작업도 포함됩니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/best-ai-chatbot",
+  "pubDate": "Mon, 14 Dec 2026 06:00:00 +0000",
+  "title_orig": "The 11 best AI chatbots in 2027",
+  "title_ko": "2027년 최고의 AI 챗봇 11선",
+  "summary_ko": "아마도 귀하의 회사에서 Copilot을 출시했을 수도 있습니다. 모든 소음은 혼란스럽습니다. 작업에 실제로 어떤 소음을 사용해야 합니까? 글쓰기에 완벽한 AI라도 사실 확인 시에는 실패할 수 있습니다. 코딩에 가장 적합한 것은 조정이 너무 쉬워 프롬프트에 너무 많은 시간을 투자해야 할 수 있습니다. 여러 모델을 단일 작업 흐름으로 연결해야 하는 경우 가족 이름",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/claude-vs-chatgpt",
+  "pubDate": "Mon, 14 Dec 2026 06:00:00 +0000",
+  "title_orig": "Claude vs. ChatGPT: Which is best? [2026]",
+  "title_ko": "Claude 대 ChatGPT: 어느 것이 가장 좋나요? [2026]",
+  "summary_ko": "OpenAI가 2022년 후반에 ChatGPT를 출시했을 때 기술 작가(저 포함)는 한계를 테스트하는 데 집착했습니다. 몇 달 후 Anthropic의 Claude가 현장에 등장하자 초점은 정면 작업 비교(객체 수 세기 또는 윤리적 딜레마 탐색 등)로 옮겨져 어떤 모델이 더 유능했는지 알아내려고 노력했습니다. 2026년 - 셀 수 없이 많은 모델 업데이트를 거쳐 이제 판도를 바꾸는 에이전트 기능을 갖추게 됩니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/google-local-service-ads",
+  "pubDate": "Mon, 14 Dec 2026 05:00:00 +0000",
+  "title_orig": "Google Local Services Ads (LSAs): A complete guide to getting started",
+  "title_ko": "Google 지역 서비스 광고(LSA): 시작을 위한 전체 가이드",
+  "summary_ko": "Google에서 지역 서비스 광고(LSA)를 출시하기 전에는 배관공이나 자물쇠 제조공과 같은 지역 채용인을 검색하기 위해 Google을 사용하는 것이 항상 주저했습니다. 이러한 유형의 지역 서비스의 경우 검색 엔진 결과 페이지(SERP)에서 최고의 자리를 차지한다고 해서 반드시 최고의 서비스를 제공한다는 의미는 아닙니다. 내 경험에 따르면 실제로 업계 최고의 옵션인 최고의 자리를 두고 경쟁할 수 있는 수단이 없는 것은 소규모 기업인 경우가 많습니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/automate-microsoft-copilot-zapier-mcp",
+  "pubDate": "Mon, 14 Dec 2026 05:00:00 +0000",
+  "title_orig": "Microsoft Copilot automation: How to connect Copilot Studio to Zapier MCP",
+  "title_ko": "Microsoft Copilot 자동화: Copilot Studio를 Zapier MCP에 연결하는 방법",
+  "summary_ko": "Copilot Studio는 기술 자료로부터 답변을 제공하는 지원 에이전트, Teams에 상주하는 내부 도우미 또는 웹 사이트의 영업 보조원과 같은 고유한 AI 에이전트를 구축하기 위한 Microsoft의 도구입니다. HubSpot에서 거래를 검색하거나 Jira 문제를 제출하거나 Slack에 게시하려는 순간에는 해당 앱에 대한 경로가 필요합니다. Zapier를 사용하면 Copilot Studio가 앱에 접근할 수 있습니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/calendly-vs-acuity",
+  "pubDate": "Mon, 14 Dec 2026 05:00:00 +0000",
+  "title_orig": "Calendly vs. Acuity: Which scheduling app should you use? [2027]",
+  "title_ko": "Calendly vs. Acuity: 어떤 일정 앱을 사용해야 할까요? [2027]",
+  "summary_ko": "온라인으로 할 수 없다면 누구도 회의나 약속을 예약하고 싶어하지 않습니다. 즉, 2003년 이메일을 주고받으며 향수를 불러일으키는 사람이 아니라면 일정 관리 앱이 필요하다는 의미입니다. 가장 잘 알려진 일정 관리 앱 중 두 가지는 Calendly와 Acuity입니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/migrate-zaps",
+  "pubDate": "Mon, 14 Dec 2026 05:00:00 +0000",
+  "title_orig": "How to migrate your original Zaps to code-backed Zaps",
+  "title_ko": "원본 Zap을 코드 지원 Zap으로 마이그레이션하는 방법",
+  "summary_ko": "저는 법률 보조원으로 일하면서 동료들에게 시간 추적 로그 자동화의 이점을 설득하려고 노력했지만 대부분 실패했던 이래로 Zapier 자동화를 구축하고 실행해 왔습니다. 오해하지 마십시오. Zapier는 작업을 간소화하려는 모든 사람에게 항상 강력한 자산이었습니다. 하지만 상황은 더욱 좋아졌고, 코드 지원 Zap에 대한 최신 업그레이드가 가장 큰 업그레이드입니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/best-instagram-scheduling-app",
+  "pubDate": "Mon, 14 Dec 2026 04:00:00 +0000",
+  "title_orig": "The 4 best Instagram scheduling apps in 2027",
+  "title_ko": "2027년 최고의 인스타그램 일정 관리 앱 4개",
+  "summary_ko": "Instagram은 세계에서 가장 인기 있는 소셜 미디어 사이트 중 하나이지만 시각적이기 때문에 다른 소셜 미디어 앱과는 다른 고유한 문화를 가지고 있습니다. 이는 Facebook과 같은 다목적 소셜 미디어 사이트나 X-이전의 Twitter와 같은 텍스트 기반 소셜 미디어 앱이 아니라 그 자체입니다. 거의 모든 소셜 미디어 관리 앱을 사용하여 Instagram 계정에 대한 게시물과 스토리를 예약할 수 있지만,",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
   "source": "Shtelo",
   "link": "https://me.shtelo.org/2026/12/week-1209/",
   "pubDate": "Sat, 12 Dec 2026 15:00:00 +0000",
@@ -25,6 +133,15 @@
   "title_ko": "회계법인을 위한 Trello: 적합한 도구인가요?",
   "summary_ko": "Trello는 시각적 보드를 원하지만 동일한 도구에서 고객 요청, 청구 또는 보고서가 필요하지 않은 짧은 고객 목록을 가진 개인 회계사 또는 소규모 팀에 적합합니다. 비용은 최대 10명의 공동 작업자의 경우 $0, Standard의 경우 사용자당 월 $5, Premium의 경우 달력, 타임라인 및 대시보드 보기에 필요한 $10입니다. 웹, 데스크톱, 모바일 앱이 포함된 클라우드 전용이며 Workspace당 최대 10명의 공동작업자를 위한 무료 요금제입니다.",
   "feed": "https://financial-cents.com/resources/articles/feed/"
+ },
+ {
+  "source": "TechJunkie",
+  "link": "https://www.techjunkie.com/how-to-check-your-pcs-cpu-temperature-on-windows-11/",
+  "pubDate": "Fri, 11 Dec 2026 13:00:00 +0000",
+  "title_orig": "How to Check Your PC’s CPU Temperature on",
+  "title_ko": "PC의 CPU 온도를 확인하는 방법",
+  "summary_ko": "Windows에서 컴퓨터 온도를 확인하려면 PC의 펌웨어, 전용 모니터링 도구 또는 PC 제조업체가 이미 설치한 유틸리티가 필요합니다. Windows에서 CPU 온도를 보려면 다음 단계를 따르세요. 온도 판독값을 찾아보세요.",
+  "feed": "https://www.techjunkie.com/feed/"
  },
  {
   "source": "Financial-cents",
@@ -1680,123 +1797,6 @@
   "title_orig": "Your guide to marketing automation",
   "title_ko": "마케팅 자동화 가이드",
   "summary_ko": "마케팅 팀은 계속 늘어나는 도구 스택을 관리하는 동시에 리드 포착, 채널 전반에 걸쳐 리드 육성, 캠페인 성과 추적, 모든 접점 개인화 등 많은 작업을 수행합니다. 마케팅 자동화가 필요한 곳입니다. AI 비서에 Zapier를 추가하고 실행하려는 캠페인을 설명하면 에이전트가 이를 Zap으로 전환합니다.",
-  "feed": "https://zapier.com/blog/feeds/latest/"
- },
- {
-  "source": "Wiley",
-  "link": "https://onlinelibrary.wiley.com/doi/10.1111/jbfa.70095?af=R",
-  "pubDate": "Mon, 16 Nov 2026 20:52:25 -0800",
-  "title_orig": "Credit Tightening and Earnings Quality",
-  "title_ko": "신용긴축과 이익의 질",
-  "summary_ko": "우리는 신용 긴축이 기업의 이익 질(EQ)에 미치는 영향을 조사합니다. 신용 긴축 기간 동안 대출 기관과 차용자 간의 대리인 갈등이 심화되어 기업은 부족한 신용 자원을 두고 경쟁하기 위해 EQ를 조정하게 됩니다. 신용 긴축이 지방 정부 부채의 밀어내기 효과에 의해 유발되고 도시마다 다른 중국의 독특한 환경을 활용하면 기업이 신용 긴축에 대응하여 EQ를 향상시키는 것으로 나타났습니다.",
-  "feed": "http://onlinelibrary.wiley.com/rss/journal/10.1111/(ISSN)1468-5957"
- },
- {
-  "source": "note",
-  "link": "https://note.com/uipathjapan/n/n2f712940e904",
-  "pubDate": "Tue, 17 Nov 2026 10:01:39 +0900",
-  "title_orig": "「AI活用を組織レベルで成果につなげる現実解」副社長・中山が示すAI活用の本質",
-  "title_ko": "「AI 활용을 조직 레벨로 성과에 연결하는 현실해」 부사장・나카야마가 나타내는 AI 활용의 본질",
-  "summary_ko": "“생성 AI나 AI 에이전트를 어떻게 사용하면 조직 전체에서 확실한 성과로 이어질 수 있을까”―― 많은 기업들이 이 질문을 마주하고 있습니다. UiPath 일본법인에서 부사장을 맡은 나카야마 유노유키는 “열쇠를 잡는 것은 AI에만 의존하는 것이 아니라 정확성을 담보할 수 있는 룰 베이스의 자동화와 조합하는 것”이라고 말합니다. 10년 후 추구해 온 「AI 활용의 현실해」는 UiPath에 있어",
-  "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "Or",
-  "link": "https://news.kicpa.or.kr/news/articleView.html?idxno=4276",
-  "pubDate": "Tue, 17 Nov 2026 09:00:00 +0900",
-  "title_orig": "AI가 분석하고, 회계사가 판단한다",
-  "title_ko": "AI가 분석하고, 회계사가 판단한다",
-  "summary_ko": "회계기준이나 세법을 찾아보고, 방대한 거래자료를 분석하고, 재무제표의 주요 변동 원인을 설명하는 일까지 AI의 도움을 받을 수 있게 되었다. 과거에는 상당한 시간과 노력이 필요했던 업무를 이제는 AI를 활용해 훨씬 빠르게 수행할 수 있다. AI가 만든 자료를 다시 검증해야 하는 시대 AI의 발전은 회계사가 업무를 수행하는 방식뿐 아니라 검토해야 할 자료가 만들어지는 과정까지 변화시키고 있다.",
-  "feed": "https://cdn.news.kicpa.or.kr/rss/gn_rss_allArticle.xml"
- },
- {
-  "source": "Or",
-  "link": "https://news.kicpa.or.kr/news/articleView.html?idxno=4313",
-  "pubDate": "Tue, 17 Nov 2026 08:57:46 +0900",
-  "title_orig": "삼정KPMG, ‘이커머스 시장 재편과 새로운 경쟁 전략’ 보고서 발간",
-  "title_ko": "삼정KPMG, ‘이커머스 시장 재편과 새로운 경쟁 전략’ 보고서 발간",
-  "summary_ko": "삼정KPMG ‘이커머스 시장 재편과 새로운 경쟁 전략’ 보고서 (제공 / 삼정KPMG) 국내 이커머스 시장의 성장세가 한 자릿수로 둔화하면서 기업의 경쟁 전략도 ‘규모의 경쟁’에서 고객과 파트너, 글로벌 시장을 유기적으로 연결하는 ‘생태계 경쟁’으로 이동하고 있다는 분석이 나왔다. 삼정KPMG(회장 김교태)는 17일 ‘이커머스 시장 재편과 새로운 경쟁 전략’ 보고서를 발간하고 국내 이커머스 시장이 성숙기에 접어든 가운데 경쟁 구도가 수익성, 고객 접점, 글로벌 시장을 중심으로 빠르게 재편되고 있다고 분석했다. 시장 성숙과 함께 경쟁 구도도 달라지고 있다.",
-  "feed": "https://cdn.news.kicpa.or.kr/rss/gn_rss_allArticle.xml"
- },
- {
-  "source": "Or",
-  "link": "https://news.kicpa.or.kr/news/articleView.html?idxno=4312",
-  "pubDate": "Tue, 17 Nov 2026 08:48:33 +0900",
-  "title_orig": "김민석 \"AI부정행위 적발시 시험 응시 10년 제한 입법 추진\"",
-  "title_ko": "김민석 \"AI부정행위 적발시 시험 응시 10년 제한 입법 추진\"",
-  "summary_ko": "최고위 발언하는 김민석 대표 (서울=연합뉴스) 이동해 기자 = 더불어민주당 김민석 대표가 16일 국회에서 열린 최고위원회의에서 발언하고 있다. 2026.11.16 eastsea@yna.co.kr (서울=연합뉴스) 최평천 기자 = 더불어민주당 김민석 대표는 17일 대학수학능력시험(수능·19일)을 앞두고 인공지능(AI)을 활용한 시험 부정행위에 대한 우려가 고조되고 있는 것과 관련, \"적발 시 (응시 자격을) 최대 10년간 제한하는 (내용의) 입법화를 준비하겠다\"고 밝혔다. 김 대표는 이날 당 유튜브 '민티07'에 출연, \"현재 부정행위가 적발되면 국가시험은 5년의 (응시) 제한이 있고, 수능의 경우 다음 시험을 보는 것을 제한한다.",
-  "feed": "https://cdn.news.kicpa.or.kr/rss/gn_rss_allArticle.xml"
- },
- {
-  "source": "note",
-  "link": "https://note.com/zhenglong/n/n965666ce8802",
-  "pubDate": "Tue, 17 Nov 2026 08:44:18 +0900",
-  "title_orig": "もう一度行きたい国は、ありません！",
-  "title_ko": "다시 가고 싶은 나라는 없습니다!",
-  "summary_ko": "주위에서 「잘 해외에 가고 있는 사람」이라고 인지되게 되면 반드시 묻는 왕도의 질문은, 이라고 생각하지만 여러분 어떻습니까? 이 질문, 매우 곤란하네요 ~ (웃음)",
-  "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "Or",
-  "link": "https://news.kicpa.or.kr/news/articleView.html?idxno=4311",
-  "pubDate": "Tue, 17 Nov 2026 08:11:38 +0900",
-  "title_orig": "디지털결제 확산에 전자금융업 매출 6.3조원…상반기 기준 최대",
-  "title_ko": "디지털결제 확산에 전자금융업 매출 6.3조원…상반기 기준 최대",
-  "summary_ko": "PG사 (PG) [강민지 제작] 일러스트 (서울=연합뉴스) 강류나 기자 = 디지털 결제 시장이 확대되며 올해 상반기 전자금융업 매출이 상반기 기준 가장 많은 수준을 기록했다. 17일 금융감독원이 발표한 '2026년 상반기 전자금융업 영업실적'에 따르면 올해 상반기 전자금융업 매출이 6조3천억원으로 집계됐다. 이는 작년 동기(5조5천억원)보다 8천억원(14.5%) 증가한 규모로, 상반기 기준 역대 최대다.",
-  "feed": "https://cdn.news.kicpa.or.kr/rss/gn_rss_allArticle.xml"
- },
- {
-  "source": "Or",
-  "link": "https://news.kicpa.or.kr/news/articleView.html?idxno=4310",
-  "pubDate": "Tue, 17 Nov 2026 08:06:36 +0900",
-  "title_orig": "올해 두나무 흑자·빗썸 적자…\"배경엔 회계기준 차이\"",
-  "title_ko": "올해 두나무 흑자·빗썸 적자…\"배경엔 회계기준 차이\"",
-  "summary_ko": "[연합뉴스 자료사진] (서울=연합뉴스) 박수현 기자 = 올해 국내 양대 가상자산 거래소 누적 당기순이익이 엇갈린 배경에 회계기준 차이가 있는 것으로 알려졌다. 17일 가상자산 업계에 따르면, 두나무의 올해 1∼3분기 매출은 5천598억원, 영업이익은 1천80억원으로 작년 동기 대비 각각 52.8%, 86.2% 줄었다. 빗썸 누적 매출은 2천282억원, 영업이익이 68억원으로 각각 56.6%, 95.7% 감소했다.",
-  "feed": "https://cdn.news.kicpa.or.kr/rss/gn_rss_allArticle.xml"
- },
- {
-  "source": "note",
-  "link": "https://note.com/jumpeiyoshida/n/n404203bd9b97",
-  "pubDate": "Tue, 17 Nov 2026 07:43:06 +0900",
-  "title_orig": "「SaaS is dead」の逆風下で挑んだ資金調達 〜アナリスト出身CFOが、投資家目線で設計した8つの工夫〜",
-  "title_ko": "「SaaS is dead」의 역풍하에서 도전한 자금 조달 ~애널리스트 출신 CFO가, 투자가 시선으로 설계한 8개의 궁리~",
-  "summary_ko": "소개 : \"SaaS is dead\"의 역풍 하에서 22.1억엔을 조달 2026년 1월, 카미나시는 시리즈 C의 자금 조달 활동을 개시했습니다. 그런데 투자자 면담을 시작한 불과 1주일 후 Anthropic이 Claude Cowork를 발표.",
-  "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "note",
-  "link": "https://note.com/shimoken0717/n/nb201ca64355f",
-  "pubDate": "Tue, 17 Nov 2026 03:49:39 +0900",
-  "title_orig": "何年も何回も経験してきたこと",
-  "title_ko": "몇 년 동안 여러 번 경험해 온 것",
-  "summary_ko": "이 일을 하고 있는 곳이 있습니다만 그래도, 평상시부터 의식하고 있는 것은 「『한다』만으로 끝나지 않는 것」",
-  "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "TechJunkie",
-  "link": "https://www.techjunkie.com/how-to-rescue-a-messy-product-photo-before-you-reshoot-it/",
-  "pubDate": "Mon, 16 Nov 2026 16:53:07 +0000",
-  "title_orig": "How To Rescue A Messy Product Photo Before You Reshoot It",
-  "title_ko": "지저분한 제품 사진을 다시 촬영하기 전에 복구하는 방법",
-  "summary_ko": "오늘 목록을 게시할 준비가 되었습니다. 가장 좋은 사진은 주방 카운터에서 찍은 것입니다. 모든 것을 흰색으로 다시 촬영하는 것이 안전한 대답이며, 한 시간이나 주말이 없을 수도 있습니다. 더 나은 질문은 지저분한 사진을 얼마나 저장할 수 있는지, 그리고 결과를 신뢰하기 전에 무엇을 확인해야 하는지입니다.",
-  "feed": "https://www.techjunkie.com/feed/"
- },
- {
-  "source": "Shtelo",
-  "link": "https://me.shtelo.org/2026/11/evincavas-tlaca-0/",
-  "pubDate": "Mon, 16 Nov 2026 15:00:00 +0000",
-  "title_orig": "에빈카바스: 틀라카 원년 2026-11-17",
-  "title_ko": "에빈카바스: 틀라카 원년 2026-11-17",
-  "summary_ko": "(피드에 본문이 없어 제목만 번역했습니다)",
-  "feed": "https://my-claude.hahnjunhee.workers.dev/rssmaker/feed?url=https%3A%2F%2Fme.shtelo.org%2F"
- },
- {
-  "source": "Zapier",
-  "link": "https://zapier.com/blog/track-google-alerts-in-any-app",
-  "pubDate": "Mon, 16 Nov 2026 14:32:00 +0000",
-  "title_orig": "How to track Google Alerts in Slack, Trello, or almost any app",
-  "title_ko": "Slack, Trello 또는 거의 모든 앱에서 Google 알리미를 추적하는 방법",
-  "summary_ko": "Google 알리미를 사용하면 모든 주제의 헤드라인을 쉽게 확인할 수 있지만 한 가지 큰 단점이 있습니다. 헤드라인은 이메일을 통해 전달됩니다. Google 알리미에 대한 RSS 피드를 얻는 방법과 해당 RSS 피드를 사용하여 Google 알리미를 Slack, SMS, Google 시트 또는 기본적으로 상상할 수 있는 모든 앱으로 보내는 방법은 다음과 같습니다. Google 알리미 RSS 피드를 만드는 방법 조금 묻혀 있지만 Google 알리미는 실제로 RSS 옵션을 제공합니다.",
   "feed": "https://zapier.com/blog/feeds/latest/"
  }
 ]
