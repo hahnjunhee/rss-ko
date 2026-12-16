@@ -9,6 +9,15 @@
   "feed": "https://zapier.com/blog/feeds/latest/"
  },
  {
+  "source": "Financial-cents",
+  "link": "https://financial-cents.com/resources/articles/accounting-workflow-automation/",
+  "pubDate": "Tue, 15 Dec 2026 17:57:59 +0000",
+  "title_orig": "Accounting Workflow Automation: The Complete Guide for Firms (2027)",
+  "title_ko": "회계 워크플로 자동화: 기업을 위한 전체 가이드(2027)",
+  "summary_ko": "회계 업무 흐름 자동화가 바로 그 시스템입니다. 회계 워크플로우 자동화는 소프트웨어를 사용하여 반복적인 고객 작업 및 문서 요청부터 알림, 작업 전달 및 마감일 관리에 이르기까지 반복 가능한 회계 프로세스를 실행합니다. 정의: 회계 워크플로 자동화는 소프트웨어를 사용하여 회사의 반복 가능한 프로세스를 실행하는 것입니다.",
+  "feed": "https://financial-cents.com/resources/articles/feed/"
+ },
+ {
   "source": "Zapier",
   "link": "https://zapier.com/blog/best-time-tracking-apps",
   "pubDate": "Tue, 15 Dec 2026 11:00:00 +0000",
@@ -33,6 +42,15 @@
   "title_orig": "Gemini Canvas: What it is and how to use it",
   "title_ko": "Gemini Canvas: 정의 및 사용 방법",
   "summary_ko": "저는 최근 바이브 코딩에 입문했고 Gemini Canvas가 앱을 Google 사이트 도구로 직접 보낼 수 있다는 것을 알게 되었습니다. 전체 웹사이트를 구축하지 않고도 온라인에서 무언가를 얻을 수 있는 빠른 방법인 것 같아서 한번 시도해 보았습니다. Gemini Canvas의 앱 공유 기능이 저를 매료시켰지만 제가 계속 실험하게 된 것은 하나의 콘텐츠로 얼마나 많은 일을 할 수 있는지였습니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/best-llm",
+  "pubDate": "Tue, 15 Dec 2026 04:00:00 +0000",
+  "title_orig": "The best large language models (LLMs) in 2027",
+  "title_ko": "2027년 최고의 대형 언어 모델(LLM)",
+  "summary_ko": "LLM(대형 언어 모델)은 ChatGPT 및 Claude와 같은 챗봇, Claude Code 및 Codex와 같은 코딩 도구, 검색 및 Apple Intelligence의 Google AI Answers와 같은 기타 AI 기능을 지원하는 AI 모델입니다. 동일한 종류의 모델을 사용하면 이메일 초안을 작성하고, 문서를 분석하고, 코드를 작성하고, 컴퓨터에서 앱을 직접 실행할 수도 있습니다. 이제 LLM이 널리 보급된 지 몇 년이 지났고 LLM은 사람들이 일하고 배우는 방식을 재편했습니다.",
   "feed": "https://zapier.com/blog/feeds/latest/"
  },
  {
@@ -1779,24 +1797,6 @@
   "title_orig": "How to automate Facebook Lead Ads with your AI agent and Zapier",
   "title_ko": "AI 에이전트와 Zapier를 사용하여 Facebook 잠재 고객 광고를 자동화하는 방법",
   "summary_ko": "축하합니다: Facebook 리드 광고를 통해 일부 리드를 확보하셨습니다. 이제 잠재 고객이 판매 유입 경로의 어디에 있는지에 따라 빠르게 행동해야 합니다. 예를 들어 영업팀이 기분이 좋을 때 연락하거나 육성 캠페인에 추가하거나 새로운 리드마다 CRM에서 맞춤 거래를 생성해야 할 수도 있습니다.",
-  "feed": "https://zapier.com/blog/feeds/latest/"
- },
- {
-  "source": "Zapier",
-  "link": "https://zapier.com/blog/automate-whatsapp-notifications",
-  "pubDate": "Tue, 17 Nov 2026 05:00:00 +0000",
-  "title_orig": "WhatsApp automation: Automate WhatsApp Notifications with your AI agent and Zapier",
-  "title_ko": "WhatsApp 자동화: AI 에이전트 및 Zapier를 사용하여 WhatsApp 알림 자동화",
-  "summary_ko": "문자 메시지는 이동 중에도 작업에 계속 연결될 수 있는 좋은 방법이 될 수 있습니다. 약간의 격려가 필요하다면 팀이나 상사, 심지어 엄마와도 이야기를 나눌 수 있습니다. 그리고 WhatsApp과 같은 도구를 사용하면 시간대와 국가에 상관없이 무료로 문자 메시지를 보낼 수 있습니다. 이는 분산된 팀이 있는 경우 큰 장점입니다.",
-  "feed": "https://zapier.com/blog/feeds/latest/"
- },
- {
-  "source": "Zapier",
-  "link": "https://zapier.com/blog/marketing-automation-use-cases",
-  "pubDate": "Tue, 17 Nov 2026 05:00:00 +0000",
-  "title_orig": "Your guide to marketing automation",
-  "title_ko": "마케팅 자동화 가이드",
-  "summary_ko": "마케팅 팀은 계속 늘어나는 도구 스택을 관리하는 동시에 리드 포착, 채널 전반에 걸쳐 리드 육성, 캠페인 성과 추적, 모든 접점 개인화 등 많은 작업을 수행합니다. 마케팅 자동화가 필요한 곳입니다. AI 비서에 Zapier를 추가하고 실행하려는 캠페인을 설명하면 에이전트가 이를 Zap으로 전환합니다.",
   "feed": "https://zapier.com/blog/feeds/latest/"
  }
 ]
