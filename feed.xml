@@ -6,13 +6,125 @@
 <atom:link href="https://hahnjunhee.github.io/rss-ko/feed.xml" rel="self" type="application/rss+xml"/>
 <description>외국어 RSS 피드를 한글 제목·요약으로 통합한 피드</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 10:10:05 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 03:11:28 +0000</lastBuildDate>
 <item>
 <title>[Zapier] Superhuman Docs(이전 Coda) vs. Notion: 어느 것이 가장 좋나요? [2026]</title>
 <link>https://zapier.com/blog/coda-vs-notion</link>
 <guid isPermaLink="true">https://zapier.com/blog/coda-vs-notion</guid>
 <pubDate>Wed, 10 Nov 2027 05:00:00 +0000</pubDate>
 <description>&lt;p&gt;저는 몇 년 동안 Notion을 사용하여 메모를 하고 생활을 정리하고 있습니다. 새로운 것을 시도하려는 경우 Superhuman Docs(이전의 Coda)는 Notion을 1:1로 대체할 수 있는 가장 확실한 대안이 될 수 있습니다. 이 기사의 이전 버전에서는 Notion과 Coda를 비교했습니다.&lt;/p&gt;&lt;p&gt;원제: Superhuman Docs (formerly Coda) vs. Notion: Which is best? [2026]&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Wiley] 선거구 법령 및 자발적 공개: 주요 고객 신원에 대한 증거</title>
+<link>https://onlinelibrary.wiley.com/doi/10.1111/jbfa.70103?af=R</link>
+<guid isPermaLink="true">https://onlinelibrary.wiley.com/doi/10.1111/jbfa.70103?af=R</guid>
+<pubDate>Tue, 15 Dec 2026 22:49:15 -0800</pubDate>
+<description>&lt;p&gt;기업 구성원 법령은 수탁 의무가 있는 사람이 비즈니스 의사 결정 시 비소유자 이해관계자(예: 공급업체, 직원, 채권자 및 지역 사회)의 이익을 고려할 수 있도록 허용하는 법률입니다. 우리는 이러한 법령의 채택이 비소유주 이해관계자가 원하는 정보의 자발적인 공개에 영향을 미치는지 검토합니다.&lt;/p&gt;&lt;p&gt;원제: Constituency Statutes and Voluntary Disclosure: Evidence From Major Customer Identities&lt;br/&gt;출처: Wiley&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20http%3A%2F%2Fonlinelibrary.wiley.com%2Frss%2Fjournal%2F10.1111%2F%28ISSN%291468-5957&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Zapier] MuleSoft 가격: 그만한 가치가 있나요? [2027]</title>
+<link>https://zapier.com/blog/mulesoft-pricing</link>
+<guid isPermaLink="true">https://zapier.com/blog/mulesoft-pricing</guid>
+<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+<description>&lt;p&gt;MuleSoft는 2000년대 중반부터 존재해왔습니다. 그 시절에는 저와 같은 개발자들이 여전히 CSV 파일 전송 및 덕트 테이프를 사용하여 응용 프로그램을 함께 연결하고 있었습니다. 이는 시장에 출시된 최초의 전용 데이터 통합 소프트웨어 패키지 중 하나였으며, 컴퓨터 전문가들은 이를 사용하여 인터페이스를 프로그래밍하고 복잡한 작업 흐름을 구축할 수 있다는 점을 좋아했습니다. 당시 Mule ESB(Enterprise Service Bus)라고 불리던 MuleSoft를 사랑한 또 다른 이유는 그것이 오픈소스 프로젝트였기 때문입니다.&lt;/p&gt;&lt;p&gt;원제: MuleSoft pricing: Is it worth it? [2027]&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Zapier] MuleSoft 란 무엇입니까? [2027]</title>
+<link>https://zapier.com/blog/what-is-mulesoft</link>
+<guid isPermaLink="true">https://zapier.com/blog/what-is-mulesoft</guid>
+<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+<description>&lt;p&gt;저는 엔지니어는 아니지만, 손을 잡지 않고도 서로 대화할 수 있는 지나치게 괴상한 시스템을 구축하는 것을 좋아합니다. 몇 년 전만 해도 저는 제가 근무하던 소규모 법률 회사에서 행정 업무를 자동화하기 위해 Zapier에 의존했습니다. 이제 Zapier 직원으로서 저는 작업 흐름 속도를 높이기 위해 여전히 Zapier에 연락하여 제가 실제로 좋아하는 업무 부분(예: Slack에서 최신 Survivor 에피소드에 대해 논의하는 등)에 더 많은 시간을 할애할 수 있습니다.&lt;/p&gt;&lt;p&gt;원제: What is MuleSoft? [2027]&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Zapier] 마케팅 자동화를 위한 n8n: 적합할까요? [2027]</title>
+<link>https://zapier.com/blog/n8n-for-marketing-automation</link>
+<guid isPermaLink="true">https://zapier.com/blog/n8n-for-marketing-automation</guid>
+<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+<description>&lt;p&gt;저는 첫 직장부터 자동화와 프로세스 완성에 짜증날 정도로 집착해 왔습니다. 모든 직장에서 제가 본 패턴 중 하나는 최고의 자동화 아이디어가 결코 위에서 아래로 나오지 않는다는 것입니다. 따라서 누군가 n8n이 마케팅 자동화에 적합한 도구인지 묻는다면 내 대답은 질문에서 시작됩니다. IT 또는 마케팅 중 누가 마케팅 워크플로우를 소유하고 싶습니까?&lt;/p&gt;&lt;p&gt;원제: n8n for marketing automation: Is it a good fit? [2027]&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Zapier] MuleSoft 통합: 기능 및 제한 사항</title>
+<link>https://zapier.com/blog/mulesoft-integrations</link>
+<guid isPermaLink="true">https://zapier.com/blog/mulesoft-integrations</guid>
+<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+<description>&lt;p&gt;나는 공학 학위를 가지고 있는데, 한때 그것을 의도된 목적을 위해 용감하게 사용하려고 시도했습니다. 절대 연결하고 싶지 않은 장치를 연결해 보았습니다. 내 스마트 설정에는 하나의 앱이 필요한 조명, 다른 앱이 필요한 플러그, 둘 중 하나와 대화를 거부하는 스피커가 포함되었습니다.&lt;/p&gt;&lt;p&gt;원제: MuleSoft integrations: Capabilities and limitations&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Zapier] Gumloop 대 n8n: 어느 것이 가장 좋나요? [2027]</title>
+<link>https://zapier.com/blog/gumloop-vs-n8n</link>
+<guid isPermaLink="true">https://zapier.com/blog/gumloop-vs-n8n</guid>
+<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+<description>&lt;p&gt;우리는 워크플로우 자동화 플랫폼과 관련하여 터무니없이 풍요로운 시대에 살고 있습니다. 두 가지 모두 AI를 워크플로에 넣을 것을 약속합니다(엔터프라이즈 소프트웨어의 터덕큰처럼 내부에 AI가 없으면 더 이상 존재할 수 없기 때문입니다). 하지만 문제는 그들이 완전히 그것에 대해 이야기한다는 것입니다.&lt;/p&gt;&lt;p&gt;원제: Gumloop vs. n8n: Which is best? [2027]&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Zapier] n8n 통합: n8n으로 자동화할 수 있는 것</title>
+<link>https://zapier.com/blog/n8n-integrations</link>
+<guid isPermaLink="true">https://zapier.com/blog/n8n-integrations</guid>
+<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+<description>&lt;p&gt;자동화 도구를 검색해 본 적이 있다면 아마도 n8n을 접했을 것입니다. 자동화에 대한 세부적인 제어를 원하는 개발자와 기술 팀 사이에서 인기를 얻은 소스 사용 가능(공정 코드) 워크플로 자동화 플랫폼입니다. n8n에 대해 좋아할 만한 점이 많이 있지만 통합에 관해서는 카드를 테이블 위에 올려 놓아야 합니다. 저는 버릇이 없습니다.&lt;/p&gt;&lt;p&gt;원제: n8n integrations: What you can automate with n8n&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Zapier] 맞춤형 자동화 플랫폼이란 무엇입니까? 정의, 기능 및 최고 추천</title>
+<link>https://zapier.com/blog/customizable-automation-platform</link>
+<guid isPermaLink="true">https://zapier.com/blog/customizable-automation-platform</guid>
+<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+<description>&lt;p&gt;식기 세척기를 넣는 방법에 대해서는 누구나 의견이 있습니다. 그릇은 상단 선반에 있나요, 아니면 하단에 있나요? 자동화는 그와 매우 유사합니다.&lt;/p&gt;&lt;p&gt;원제: What is a customizable automation platform? Definition, features, and top picks&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Zapier] n8n이 무엇인가요?</title>
+<link>https://zapier.com/blog/what-is-n8n</link>
+<guid isPermaLink="true">https://zapier.com/blog/what-is-n8n</guid>
+<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+<description>&lt;p&gt;10년 전 제가 법률 보조원이었고 Zapier를 사용하여 Toggl 시간 로그를 스프레드시트로 보낸 것을 자랑스러워했을 때 자동화가 무엇인지 묻는다면 제 대답은 지금과 많이 달랐을 것입니다. 자동화의 세계는 지난 10년 동안 많은 발전을 이루었습니다. 단순한 if-this-then-then 워크플로로 시작된 것이 AI, 에이전트, 분기 논리 및 전체 워크플로 시스템이 뒤에서 함께 작동할 수 있는 것으로 발전했습니다.&lt;/p&gt;&lt;p&gt;원제: What is n8n?&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Zapier] n8n은 중소기업에 적합합니까?</title>
+<link>https://zapier.com/blog/is-n8n-good-for-small-businesses</link>
+<guid isPermaLink="true">https://zapier.com/blog/is-n8n-good-for-small-businesses</guid>
+<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+<description>&lt;p&gt;저는 단독 콘텐츠 에이전시부터 소규모 법률 회사, 기업 기술 회사까지 다양한 곳에서 일했습니다. n8n은 특히 기술 팀을 위한 유능한 자동화 워크플로우 도구입니다. 그러나 소규모 기업에 적합한지 여부는 명성보다는 이를 실행할 인력과 시간이 있는지 여부에 따라 결정됩니다. 소규모 기업에서도 작동할 수 있습니다.&lt;/p&gt;&lt;p&gt;원제: Is n8n good for small businesses?&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Zapier] 이제 Claude 계정을 사용하여 Zapier에 로그인할 수 있습니다.</title>
+<link>https://zapier.com/blog/sign-in-to-zapier-with-claude</link>
+<guid isPermaLink="true">https://zapier.com/blog/sign-in-to-zapier-with-claude</guid>
+<pubDate>Wed, 16 Dec 2026 05:00:00 +0000</pubDate>
+<description>&lt;p&gt;Zapier는 이제 Claude를 사용한 로그인을 지원합니다. Claude 계정을 사용하여 Zapier에 가입하거나 기존 계정에 로그인할 수 있으므로 새 비밀번호를 만들 필요가 없습니다. 이미 Claude를 사용하고 있다면 채팅에서 첫 번째 Zap으로 더 빠르게 이동할 수 있습니다.&lt;/p&gt;&lt;p&gt;원제: You can now use your Claude account to sign in to Zapier&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Zapier] 2027년 최고의 Semrush 대안 7가지</title>
+<link>https://zapier.com/blog/semrush-alternatives</link>
+<guid isPermaLink="true">https://zapier.com/blog/semrush-alternatives</guid>
+<pubDate>Wed, 16 Dec 2026 05:00:00 +0000</pubDate>
+<description>&lt;p&gt;1.50달러짜리 핫도그 때문에 코스트코 멤버십에 가입했어요. 핫도그는 엘리트이지만 150달러 이상 쇼핑할 때마다 간식만 먹고 싶을 때 창고 비용을 지불하고 있는지 궁금해집니다. Semrush는 SEO 도구의 Costco이며 칭찬의 뜻입니다.&lt;/p&gt;&lt;p&gt;원제: The 7 best Semrush alternatives in 2027&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Zapier] 용량 계획이란 무엇입니까?</title>
+<link>https://zapier.com/blog/capacity-planning</link>
+<guid isPermaLink="true">https://zapier.com/blog/capacity-planning</guid>
+<pubDate>Wed, 16 Dec 2026 05:00:00 +0000</pubDate>
+<description>&lt;p&gt;매주 월요일 아침(일요일 밤, 기분이 더러워지면) 빈 Google 문서를 열고 주간 할 일을 계획합니다. 목록 자체는 완벽합니다. 내 문제는 내 주가 실제로 버틸 수 있는지 확인하지 않는다는 것입니다. 용량 계획은 끝없는 집안일과 지나치게 야심 찬 운동 흐름을 뺀 목록의 비즈니스 버전입니다.&lt;/p&gt;&lt;p&gt;원제: What is capacity planning?&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Zapier] Google Workspace용 Gemini란 무엇인가요?</title>
+<link>https://zapier.com/blog/gemini-for-workspace</link>
+<guid isPermaLink="true">https://zapier.com/blog/gemini-for-workspace</guid>
+<pubDate>Wed, 16 Dec 2026 05:00:00 +0000</pubDate>
+<description>&lt;p&gt;내 편집자는 최근 프로젝트 개요에 대한 피드백이 담긴 이메일을 나에게 보냈습니다. 개인적으로 노트를 분류하고 개요를 다시 작성하고 싶은 마음이 전혀 없었기 때문에 나는 가장 바람직하지 않은 작업을 수행하기 위해 Gemini를 선택했습니다. Gemini는 이메일 스레드를 읽고 내 편집자의 메모를 바탕으로 기사를 다시 썼습니다.&lt;/p&gt;&lt;p&gt;원제: What is Gemini for Google Workspace?&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Zapier] API 보안 모범 사례: 시스템을 안전하게 유지하는 11단계</title>
+<link>https://zapier.com/blog/api-security-best-practices</link>
+<guid isPermaLink="true">https://zapier.com/blog/api-security-best-practices</guid>
+<pubDate>Wed, 16 Dec 2026 05:00:00 +0000</pubDate>
+<description>&lt;p&gt;현관문을 여는 열쇠고리를 찾아 헤매다 보면, 내가 모르는 열쇠가 세 개 이상 있는 것을 발견합니다. 수년에 걸쳐 나는 Oprah가 자동차를 나눠주는 것처럼 내 집 열쇠의 사본을 나눠주었습니다. 하나는 개 돌보미에게, 다른 하나는 이웃에게, 그리고 더 이상 이름을 지정할 수 없는 사람들에게 셀 수 없이 더 많이 나눠주었습니다. 내 API 키는 좀 더 당당한 동일한 문제입니다.&lt;/p&gt;&lt;p&gt;원제: API security best practices: 11 steps to keeping your systems safe&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Zapier] 데이터 거버넌스란 무엇입니까? 완전한 가이드</title>
+<link>https://zapier.com/blog/data-governance</link>
+<guid isPermaLink="true">https://zapier.com/blog/data-governance</guid>
+<pubDate>Wed, 16 Dec 2026 05:00:00 +0000</pubDate>
+<description>&lt;p&gt;아버지와 저는 너무 많은 기기에서 사용되는 YouTube TV 로그인을 공유하고 있어서 이제는 이 계정으로 시청자가 너무 많다는 이유로 정기적으로 문제를 일으키고 있습니다. 우리는 추가 시청자가 누구인지 알지 못하며 우리가 심문하는 모든 사람은 다섯 번째를 간청합니다. 나는 걷고 말하는 데이터 거버넌스 문제입니다.&lt;/p&gt;&lt;p&gt;원제: What is data governance? A complete guide&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>[Financial-cents] 회계 워크플로 자동화: 기업을 위한 전체 가이드(2027)</title>
@@ -1294,118 +1406,6 @@
 <guid isPermaLink="true">https://zapier.com/blog/theatre-passe-muraille-next-gen-zaps</guid>
 <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
 <description>&lt;p&gt;종이 시스템과 주 28시간 John Cabanela는 2024년 4월 Theatre Passe Muraille의 임시 회계 담당자가 되었을 때 QuickBooks Desktop을 중심으로 구축된 종이 중심의 회계 시스템을 물려받았습니다. 그는 Excel 스프레드시트에서 Google 스프레드시트로의 전환을 시작으로 극장의 재무 프로세스를 클라우드로 이전하기 시작했습니다. 그러다가 재무 관리자가 된 지 몇 달 후인 2025년 6월 Intuit의 Get Connected 컨퍼런스에 참석한 누군가가 언급했습니다.&lt;/p&gt;&lt;p&gt;원제: How a part-time finance manager transformed a Toronto theatre&amp;#x27;s back office with Zapier&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[note] 마지막 현 세로</title>
-<link>https://note.com/ushiyamaj/n/nf4128ed52c06</link>
-<guid isPermaLink="true">https://note.com/ushiyamaj/n/nf4128ed52c06</guid>
-<pubDate>Tue, 17 Nov 2026 22:02:55 +0900</pubDate>
-<description>&lt;p&gt;나가노현 종단역전을 달려왔다. 현지에서는 「현 세로(켄쥬)」의 이름으로 사랑받아 올해로 제75회를 세는다. 그 마지막 대회에 올해 23번째 출전을 했다.&lt;/p&gt;&lt;p&gt;원제: 最後の県縦&lt;br/&gt;출처: note&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Zapier] 끝내기: 10가지 작업 자동화 아이디어</title>
-<link>https://zapier.com/blog/task-management</link>
-<guid isPermaLink="true">https://zapier.com/blog/task-management</guid>
-<pubDate>Tue, 17 Nov 2026 11:12:00 +0000</pubDate>
-<description>&lt;p&gt;나는 개인적인 삶을 위한 좋은 할 일 목록을 좋아합니다. (실제로 그 목록을 따르고 시기적절하게 일을 확인하는 것은 내 자신의 일입니다.) 그리고 적어도 내 멍청한 영혼에게는 작업 관리의 즐거움의 대부분은 자동화를 사용하여 모든 것이 한 곳에 표시되도록 하고 내 두뇌를 깔끔하게 유지하는 데 있습니다. 당신이 나와 같다면, 당신의 할 일은 파트너가 보낸 문자 메시지, 자녀 학교에서 보낸 이메일, 심부름 도중에 적어 둔 임의의 메모, 그리고 &amp;quot;아, 저거 진짜 해야겠다&amp;quot; 등 어디에나 표시됩니다.&lt;/p&gt;&lt;p&gt;원제: Get it done: 10 task automation ideas&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[note] Zepp에 도착했다. 데려온 것은 나였다.</title>
-<link>https://note.com/corom_345160/n/n2727b0f16a3a</link>
-<guid isPermaLink="true">https://note.com/corom_345160/n/n2727b0f16a3a</guid>
-<pubDate>Tue, 17 Nov 2026 20:00:00 +0900</pubDate>
-<description>&lt;p&gt;그 계속을 쓰려고 하고 있었다. 생각했지만 Zepp이 끝났습니다.&lt;/p&gt;&lt;p&gt;원제: Zeppに辿り着いた。連れてきてもらったのは、私だった。&lt;br/&gt;출처: note&lt;/p&gt;</description>
-</item>
-<item>
-<title>[note] 사카낙션 야마구치 이치로 씨에게 감사드립니다.</title>
-<link>https://note.com/kentabright/n/n9830d2982beb</link>
-<guid isPermaLink="true">https://note.com/kentabright/n/n9830d2982beb</guid>
-<pubDate>Tue, 17 Nov 2026 19:54:00 +0900</pubDate>
-<description>&lt;p&gt;어제 할 수 있었던 것이 오늘은 할 수 없다. 우울증으로 진단받은 후 제가 정말 무서웠던 것은 병 자체보다 그 사실이었습니다. 이불 속에서, 자신이 조금씩 부서져 가는 소리를 듣고 있는 것 같은 나날이었습니다.&lt;/p&gt;&lt;p&gt;원제: サカナクション山口一郎さんへの感謝&lt;br/&gt;출처: note&lt;/p&gt;</description>
-</item>
-<item>
-<title>[note] 기업의 역학을 가져 오지 않는다 | 자신이 아름답다고 생각하는 커뮤니티 만들기</title>
-<link>https://note.com/saturdays_tokyo/n/n78e6009a30e8</link>
-<guid isPermaLink="true">https://note.com/saturdays_tokyo/n/n78e6009a30e8</guid>
-<pubDate>Tue, 17 Nov 2026 18:16:59 +0900</pubDate>
-<description>&lt;p&gt;기업과 브랜드와 커뮤니티의 거리에 대해 씁니다. 라고 들릴 수도 있고, 기업과 커뮤니티의 관계에 관심이 있는 사람은 많다고 생각한다. 나 자신은 커뮤니티 운영을 즐겁고 느긋하게 하고 있지만, 기업이라는 큰 힘에 대해서는 항상 생각하고 있는 것이 있다.&lt;/p&gt;&lt;p&gt;원제: 企業の力学を持ち込まない｜自分が美しいと思うコミュニティをつくる&lt;br/&gt;출처: note&lt;/p&gt;</description>
-</item>
-<item>
-<title>[note] 고화소기로 촬영한 사진을 크게 프린트하면 감격한 이야기</title>
-<link>https://note.com/nahomachida/n/n46262ce7fa20</link>
-<guid isPermaLink="true">https://note.com/nahomachida/n/n46262ce7fa20</guid>
-<pubDate>Tue, 17 Nov 2026 17:44:12 +0900</pubDate>
-<description>&lt;p&gt;2026년 8월~9월에 개최한 개인전에서는, 전시 작품의 약 8할을 SONY α7R V로 촬영했습니다(일부, α7 III도 사용하고 있습니다). 이번, 전시 작품의 대부분을 촬영한 α7R V는, SONY의 고화소 모델 「α7R 시리즈」의 카메라입니다. 크게 프린트해 전시해 보고 느낀 것을 쓰고 있습니다.&lt;/p&gt;&lt;p&gt;원제: 高画素機で撮影した写真を大きくプリントしたら感激した話&lt;br/&gt;출처: note&lt;/p&gt;</description>
-</item>
-<item>
-<title>[note] GPU를 2장으로 늘려서 퍼진 세계</title>
-<link>https://note.com/hatake716/n/na0ab5020a77c</link>
-<guid isPermaLink="true">https://note.com/hatake716/n/na0ab5020a77c</guid>
-<pubDate>Tue, 17 Nov 2026 17:36:09 +0900</pubDate>
-<description>&lt;p&gt;일반적으로 사용하는 OS는 Linux의 NixOS입니다. 원래 사용하고 있던 것과 같은 GPU를, 또 1장 추가한 이야기입니다. 이번에는, GPU를 2장으로 한 나의 PC로, 실제로 무엇을 할 수 있게 되었는가를 써 보겠습니다.&lt;/p&gt;&lt;p&gt;원제: GPUを２枚に増やしたことで広がった世界&lt;br/&gt;출처: note&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Zapier] CRM 자동화: AI 에이전트 및 Zapier를 사용한 CRM 자동화 가이드</title>
-<link>https://zapier.com/blog/crm-automation</link>
-<guid isPermaLink="true">https://zapier.com/blog/crm-automation</guid>
-<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
-<description>&lt;p&gt;고객 관계 관리 도구(또는 CRM)는 영업 및 마케팅 팀의 중요한 허브이지만 단순히 연락처 정보를 저장하는 장소는 아닙니다. 효과적으로 사용하면 CRM은 전체 고객 여정에서 관계를 추적하고, 파이프라인을 관리하고, 접점을 조정하기 위한 중앙 명령 센터가 됩니다. 하지만 여기에 문제가 있습니다. 대부분의 활동은 CRM에서 발생하지 않습니다.&lt;/p&gt;&lt;p&gt;원제: CRM automation: A guide to automating your CRM with your AI agent and Zapier&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Zapier] Google 드라이브 자동화: Zapier를 사용하여 AI 에이전트에서 Google 드라이브를 자동화합니다.</title>
-<link>https://zapier.com/blog/automate-google-drive</link>
-<guid isPermaLink="true">https://zapier.com/blog/automate-google-drive</guid>
-<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
-<description>&lt;p&gt;마닐라 폴더로 가득 찬 오래된 금속 파일 캐비닛을 뒤지던 것을 기억하십니까? 해당 파일 캐비닛을 Google 드라이브로 업그레이드했지만 여전히 동일한 문제에 직면합니다. 이미 사용 중인 AI 도우미에 Zapier를 추가하세요.&lt;/p&gt;&lt;p&gt;원제: Google Drive automation: Automate Google Drive from your AI agent with Zapier&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Zapier] 캘린더 자동화: AI 에이전트와 Zapier를 사용하여 캘린더를 자동화하는 5가지 방법</title>
-<link>https://zapier.com/blog/connect-everything-calendar</link>
-<guid isPermaLink="true">https://zapier.com/blog/connect-everything-calendar</guid>
-<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
-<description>&lt;p&gt;내 달력은 기본적으로 근무일의 매 순간을 어떻게 보내는지를 나타냅니다. 이는 내 작업의 우선순위를 정하고, 회의를 준비하는 데 도움이 되며, 특정 작업을 완료해야 하는 다운타임이 있을 때 알려줍니다. 이벤트 교차 게시부터 다양한 캘린더(여러 개가 있음), 특정 프로젝트에 대한 캘린더 시간 차단에 이르기까지 Zapier는 일정을 완벽하게 관리하는 데 도움이 됩니다.&lt;/p&gt;&lt;p&gt;원제: Calendar automation: 5 ways to automate your calendar with your AI agent and Zapier&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Zapier] Facebook 자동화: AI 에이전트와 Zapier를 사용하여 페이지를 간소화하는 6가지 방법</title>
-<link>https://zapier.com/blog/how-to-automate-your-business-facebook-page-for-easier-marketing</link>
-<guid isPermaLink="true">https://zapier.com/blog/how-to-automate-your-business-facebook-page-for-easier-marketing</guid>
-<pubDate>Tue, 17 Nov 2026 07:00:00 +0000</pubDate>
-<description>&lt;p&gt;Facebook 페이지를 통해 기업은 브랜드를 홍보하고 서비스에 대해 자세히 알아보는 데 관심이 있는 고객 또는 잠재 고객과 대화를 시작할 수 있습니다. Facebook 페이지는 리뷰, 이벤트 및 청중이 알고 싶어할 만한 모든 것을 공유하는 중심 위치여야 합니다. Facebook 페이지를 설정하는 것은 쉽지만 비즈니스를 성장시키면서 최신 상태로 유지하는 것은 까다로울 수 있습니다.&lt;/p&gt;&lt;p&gt;원제: Facebook automation: 6 ways to streamline your Pages with your AI agent and Zapier&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Zapier] AI 에이전트 및 Zapier와 Google 캘린더를 통합하고 자동화하는 방법</title>
-<link>https://zapier.com/blog/automate-google-calendar-with-zapier</link>
-<guid isPermaLink="true">https://zapier.com/blog/automate-google-calendar-with-zapier</guid>
-<pubDate>Tue, 17 Nov 2026 07:00:00 +0000</pubDate>
-<description>&lt;p&gt;아침에 출근하기 전에 가장 먼저 하는 일은 구글 캘린더를 확인하는 것입니다. 이는 팀 회의, 주의가 필요한 프로젝트, 심지어 그 사이에 맞춰야 하는 심부름까지 포함하여 앞으로 있을 모든 일에 대한 진실의 원천입니다. 하지만 Google 캘린더를 사용하여 하루를 정리하더라도 일정이 빠르게 채워지면 중요한 작업의 우선순위를 정하는 것이 여전히 번거로울 수 있습니다.&lt;/p&gt;&lt;p&gt;원제: How to integrate and automate Google Calendar with your AI agent and Zapier&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Zapier] Zapier로 메모 작성 앱을 자동화하는 방법</title>
-<link>https://zapier.com/blog/automate-note-taking</link>
-<guid isPermaLink="true">https://zapier.com/blog/automate-note-taking</guid>
-<pubDate>Tue, 17 Nov 2026 07:00:00 +0000</pubDate>
-<description>&lt;p&gt;나는 실제 노트에 펜으로 종이에 메모를 하면서 내 인생 전체를 정리하곤 했습니다. 물론 그것은 내 개인 생활과 직장 생활을 추적하는 매우 지저분한 방법이었습니다. 하지만 메모 앱을 사용해도 정리가 흩어지기 쉽다는 것을 발견했습니다.&lt;/p&gt;&lt;p&gt;원제: How to automate your note taking app with Zapier&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Wiley] 관리능력과 직원 직장 보건 및 안전</title>
-<link>https://onlinelibrary.wiley.com/doi/10.1111/jbfa.70098?af=R</link>
-<guid isPermaLink="true">https://onlinelibrary.wiley.com/doi/10.1111/jbfa.70098?af=R</guid>
-<pubDate>Mon, 16 Nov 2026 21:13:07 -0800</pubDate>
-<description>&lt;p&gt;본 연구는 자본을 수익으로 효율적으로 전환하는 관리 능력(“관리 능력”이라고 함)과 직원 작업장 보건 및 안전 위반 사이의 관계를 조사합니다. 우리는 관리 능력과 직원의 직장 보건 및 안전 위반 사이의 긍정적인 연관성을 문서화합니다.&lt;/p&gt;&lt;p&gt;원제: Managerial Ability and Employee Workplace Health and Safety&lt;br/&gt;출처: Wiley&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20http%3A%2F%2Fonlinelibrary.wiley.com%2Frss%2Fjournal%2F10.1111%2F%28ISSN%291468-5957&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Zapier] Zapier MCP로 OpenClaw를 안전하게 자동화하는 5가지 방법</title>
-<link>https://zapier.com/blog/automate-openclaw-zapier-mcp</link>
-<guid isPermaLink="true">https://zapier.com/blog/automate-openclaw-zapier-mcp</guid>
-<pubDate>Tue, 17 Nov 2026 05:00:00 +0000</pubDate>
-<description>&lt;p&gt;OpenClaw가 입소문이 났을 때, 나와 이야기를 나눈 대부분의 사람들의 반응은 감동과 두려움이 혼합된 반응이었습니다. 오픈 소스 AI 개인 비서가 당신이 자는 동안 자동차 거래를 협상하거나 WhatsApp을 통해 보험 회사와 싸울 수 있다는 생각은 처리해야 할 일이 많았습니다. OpenClaw는 사용자가 제어하는 컴퓨터나 서버에서 실행되는 AI 에이전트와 WhatsApp 또는 Telegram과 같은 메시징 앱에서 대화할 수 있는 게이트웨이라는 두 부분으로 구성됩니다.&lt;/p&gt;&lt;p&gt;원제: 5 ways to safely automate OpenClaw with Zapier MCP&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Zapier] AI 에이전트와 Zapier를 사용하여 Facebook 잠재 고객 광고를 자동화하는 방법</title>
-<link>https://zapier.com/blog/automate-facebook-lead-ads</link>
-<guid isPermaLink="true">https://zapier.com/blog/automate-facebook-lead-ads</guid>
-<pubDate>Tue, 17 Nov 2026 05:00:00 +0000</pubDate>
-<description>&lt;p&gt;축하합니다: Facebook 리드 광고를 통해 일부 리드를 확보하셨습니다. 이제 잠재 고객이 판매 유입 경로의 어디에 있는지에 따라 빠르게 행동해야 합니다. 예를 들어 영업팀이 기분이 좋을 때 연락하거나 육성 캠페인에 추가하거나 새로운 리드마다 CRM에서 맞춤 거래를 생성해야 할 수도 있습니다.&lt;/p&gt;&lt;p&gt;원제: How to automate Facebook Lead Ads with your AI agent and Zapier&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
