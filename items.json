@@ -9,6 +9,15 @@
   "feed": "https://zapier.com/blog/feeds/latest/"
  },
  {
+  "source": "Shtelo",
+  "link": "https://me.shtelo.org/2026/12/week-1216/",
+  "pubDate": "Sat, 19 Dec 2026 15:00:00 +0000",
+  "title_orig": "12월 3주차 회고: 창조 2026-12-20",
+  "title_ko": "12월 3주차 회고: 창조 2026-12-20",
+  "summary_ko": "(피드에 본문이 없어 제목만 번역했습니다)",
+  "feed": "https://my-claude.hahnjunhee.workers.dev/rssmaker/feed?url=https%3A%2F%2Fme.shtelo.org%2F"
+ },
+ {
   "source": "Financial-cents",
   "link": "https://financial-cents.com/resources/articles/client-tax-questionnaire/",
   "pubDate": "Fri, 18 Dec 2026 14:06:49 +0000",
@@ -1788,15 +1797,6 @@
   "title_orig": "How to create AI agents",
   "title_ko": "AI 에이전트를 만드는 방법",
   "summary_ko": "불행히도 나와 내 끔찍할 정도로 긴 TBR 목록에는 내 전체 작업량을 로봇에 넘겨서 대신 보더 콜리 믹스를 들고 소파에 누워 판타지 소설을 폭음할 수 있는 방법을 아직 발명하지 못했습니다. 그러나 AI 에이전트는 이에 가장 가까운 것입니다. AI 에이전트는 자율적으로 작업을 수행합니다.",
-  "feed": "https://zapier.com/blog/feeds/latest/"
- },
- {
-  "source": "Zapier",
-  "link": "https://zapier.com/blog/vibe-automation",
-  "pubDate": "Wed, 18 Nov 2026 05:00:00 +0000",
-  "title_orig": "Vibe automation: How to build powerful workflows from a prompt",
-  "title_ko": "Vibe 자동화: 프롬프트에서 강력한 워크플로를 구축하는 방법",
-  "summary_ko": "'사과'라는 단어를 읽을 때 어떤 이미지가 머리 속에 떠오르나요? 나에게 그것은 일반적으로 사과의 흐릿한 윤곽이거나 (빠르게 읽는 경우) 단어의 의미에 대한 느슨한 연결입니다. 기본적으로 책을 읽는 것만으로도 마음속으로 영화를 볼 수 있습니다.",
   "feed": "https://zapier.com/blog/feeds/latest/"
  }
 ]
