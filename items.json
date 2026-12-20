@@ -126,6 +126,15 @@
   "feed": "https://www.excelcampus.com/feed/"
  },
  {
+  "source": "TechJunkie",
+  "link": "https://www.techjunkie.com/how-to-tell-which-app-is-slowing-down-your-windows-pc/",
+  "pubDate": "Wed, 16 Dec 2026 13:00:00 +0000",
+  "title_orig": "How to Tell Which App Is Slowing Down Your Windows PC",
+  "title_ko": "Windows PC 속도를 저하시키는 앱을 확인하는 방법",
+  "summary_ko": "흔한 질문이고, 생각보다 대답하기 쉬운 질문입니다. 예를 들어, 방금 새 앱을 설치했는데 PC가 갑자기 크롤링되는 경우 문제의 원인이 새 앱이라고 확신할 수 있습니다. 이 빠른 가이드는 PC 실행 속도를 느리게 만드는 앱과 이에 대해 수행할 수 있는 작업을 찾는 데 도움이 될 수 있습니다.",
+  "feed": "https://www.techjunkie.com/feed/"
+ },
+ {
   "source": "Wiley",
   "link": "https://onlinelibrary.wiley.com/doi/10.1111/jbfa.70103?af=R",
   "pubDate": "Tue, 15 Dec 2026 22:49:15 -0800",
@@ -1788,15 +1797,6 @@
   "title_orig": "Vibe automation: How to build powerful workflows from a prompt",
   "title_ko": "Vibe 자동화: 프롬프트에서 강력한 워크플로를 구축하는 방법",
   "summary_ko": "'사과'라는 단어를 읽을 때 어떤 이미지가 머리 속에 떠오르나요? 나에게 그것은 일반적으로 사과의 흐릿한 윤곽이거나 (빠르게 읽는 경우) 단어의 의미에 대한 느슨한 연결입니다. 기본적으로 책을 읽는 것만으로도 마음속으로 영화를 볼 수 있습니다.",
-  "feed": "https://zapier.com/blog/feeds/latest/"
- },
- {
-  "source": "Zapier",
-  "link": "https://zapier.com/blog/openai-models",
-  "pubDate": "Wed, 18 Nov 2026 04:00:00 +0000",
-  "title_orig": "OpenAI models: Every model (including GPT-6.2) and what it's best for",
-  "title_ko": "OpenAI 모델: 모든 모델(GPT-6.2 포함) 및 가장 적합한 모델",
-  "summary_ko": "현재 출시되는 모든 새로운 AI 모델을 추적하는 것은 사실상 정규직입니다. GPT-6 모델은 GPT-5.6 시리즈가 나온 지 약 두 달 후에 처음 출시되었습니다. GPT-5.6 시리즈 자체는 GPT 5.5가 나온 지 3개월도 채 안 되어 출시되었습니다. 나는 지난 몇 년 동안 OpenAI의 모델에 대해 글을 써왔는데, 기사를 게시할 때마다 또 다른 새로운 모델이 떨어지는 것 같은 느낌이 듭니다.",
   "feed": "https://zapier.com/blog/feeds/latest/"
  }
 ]
