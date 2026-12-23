@@ -10,6 +10,33 @@
  },
  {
   "source": "TechJunkie",
+  "link": "https://www.techjunkie.com/fdm-vs-resin-3d-printers-choosing-for-miniatures-and-functional-parts/",
+  "pubDate": "Wed, 23 Dec 2026 01:58:01 +0000",
+  "title_orig": "FDM vs. Resin 3D Printers: Choosing for Miniatures and Functional Parts",
+  "title_ko": "FDM 대 레진 3D 프린터: 소형 및 기능성 부품 선택",
+  "summary_ko": "미니어처의 작은 디테일 때문에 프린트하고 싶다면 레진을 선택하세요. 기능적인 부분의 경우, 사용하기 전에 정확한 재료와 디자인을 용도에 맞게 일치시키세요. 새로운 피규어 세트와 토큰 트레이가 필요한 보드 게임 세트를 생각해 보세요.",
+  "feed": "https://www.techjunkie.com/feed/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/claude-models",
+  "pubDate": "Tue, 22 Dec 2026 04:00:00 +0000",
+  "title_orig": "Claude models: Fable vs. Opus vs. Sonnet vs. Haiku",
+  "title_ko": "클로드 모델: Fable vs. Opus vs. Sonnet vs. Haiku",
+  "summary_ko": "Anthropic의 Claude 제품군에는 Haiku, Sonnet, Opus 및 Fable의 네 가지 기본 모델이 있습니다. (신화도 있지만 일반 대중은 이에 접근할 수 없습니다.) 클로드 모델 네 명 모두 믿을 수 없을 정도로 능력이 뛰어납니다. 가장 작은 모델인 하이쿠(Haiku)도 2년 전 최고의 프론티어 모델보다 낫습니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/mcp-security",
+  "pubDate": "Tue, 22 Dec 2026 00:00:00 +0000",
+  "title_orig": "Is MCP secure? 6 MCP security risks and how to mitigate them",
+  "title_ko": "MCP는 안전합니까? 6가지 MCP 보안 위험과 이를 완화하는 방법",
+  "summary_ko": "자랑하려는 건 아니지만 첫 번째 이메일 주소를 등록하기 전에 전체 계약 조건을 읽었습니다. 따라서 0(무모하게 태평함)에서 10(끝없이 편집증)까지의 척도에서 나는 11이라고 해도 무방합니다. 비록 당신이 내 수준에 미치지 못하더라도, 그 작은 글씨 본능은 AI 에이전트가 앱 내에서 작업할 수 있게 하는 프로토콜인 MCP에 적합한 본능입니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "TechJunkie",
   "link": "https://www.techjunkie.com/samsung-galaxy-says-system-ui-isnt-responding-what-to-check-before-a-reset/",
   "pubDate": "Mon, 21 Dec 2026 15:35:54 +0000",
   "title_orig": "Samsung Galaxy Says “System UI Isn’t Responding”? What to Check Before a Reset",
@@ -1771,32 +1798,5 @@
   "title_ko": "필통 소개",
   "summary_ko": "얼마전까지 10월이었는데 이제 11월 중반에, 시간의 흐름은 빠르네요, 아침 저녁이 식어가는 계절이 되어 버려, 나는 매우 슬프습니다. 그런데 앞두고는 이 근처로 하고, 이번에도 붓 상자의 내용 소개해 갑니다.",
   "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "note",
-  "link": "https://note.com/imadethis/n/n330e2ce0c2af",
-  "pubDate": "Wed, 18 Nov 2026 19:24:05 +0900",
-  "title_orig": "北海道グッドデザインみやげ",
-  "title_ko": "홋카이도 굿 디자인 기념품",
-  "summary_ko": "요 전날 홋카이도에서 10박을 했다. 교토의 마이즈루에서 페리로 차와 함께 출발하여 오타루→이시카리→아사히카와→하코다테→치토세→삿포로라는 느낌으로 빙빙 돌면서 발견한 굿 디자인인 것을 소개하고 싶다. 여행할 때 디자인이 마음에 드는 드립 커피를 사서 돌아가기로 하고 있다.",
-  "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "note",
-  "link": "https://note.com/zura_zura304/n/n70cba2f5b2a2",
-  "pubDate": "Wed, 18 Nov 2026 18:33:39 +0900",
-  "title_orig": "全員計算ができなかった話",
-  "title_ko": "전원 계산을 할 수 없었던 이야기",
-  "summary_ko": "즐거웠던 연회도 언젠가는 끝난다. 코친니버스에서 조금 너무 이른 송년회도 그 예에 새지 않고, 슬슬 오픈 시간이 가까웠다. 2시간제이므로 사실을 말하면 아직 시간은 30분 정도 여유가 있었다.",
-  "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "Zapier",
-  "link": "https://zapier.com/blog/how-to-build-automated-system-on-zapier",
-  "pubDate": "Wed, 18 Nov 2026 07:00:00 +0000",
-  "title_orig": "How to build a secure automated system on Zapier",
-  "title_ko": "Zapier에서 안전한 자동화 시스템을 구축하는 방법",
-  "summary_ko": "Zapier에서는 자동화를 굳게 믿습니다. 그러나 우리 플랫폼은 단순한 \"이것이면 저거\" 작업을 자동화하는 것 이상으로 작업을 위한 완전히 자동화된 시스템을 구축할 수 있습니다. 이미 사용하고 있는 AI 도구에서 이러한 시스템을 설정하거나 원하는 대로 Zapier에서 직접 구축할 수 있습니다.",
-  "feed": "https://zapier.com/blog/feeds/latest/"
  }
 ]
