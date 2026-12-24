@@ -18,6 +18,24 @@
   "feed": "https://financial-cents.com/resources/articles/feed/"
  },
  {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/it-automation-software",
+  "pubDate": "Wed, 23 Dec 2026 05:00:00 +0000",
+  "title_orig": "The best IT automation software in 2027",
+  "title_ko": "2027년 최고의 IT 자동화 소프트웨어",
+  "summary_ko": "기본 서버 관리, 티켓팅 등 우리가 로봇에게 기꺼이 넘겨주고 싶은 귀찮은 IT 작업 목록은 끝이 없습니다. IT 자동화 소프트웨어는 이를 위해 만들어졌습니다. IT 부서를 간소화하고 원하지 않는 작업을 제거합니다. 상사가 커피 냄새를 어깨 너머로 들이마시는 동안 누가 서버를 돌보거나 중요한 오류를 수정하기 위해 분주히 움직이고 싶겠습니까? 나는 서비스 작업을 간소화하는 IT 자동화 도구를 연구하고 테스트하는 데 인정하고 싶은 것보다 더 많은 시간을 보냈습니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/ai-voice-assistants",
+  "pubDate": "Wed, 23 Dec 2026 05:00:00 +0000",
+  "title_orig": "The 6 best AI voice assistants in 2027",
+  "title_ko": "2027년 최고의 AI 음성 비서 6선",
+  "summary_ko": "다른 때에는 초밥에서 밥이 중요한지 생선이 중요한지 친구들과 20분간 논쟁을 벌이는 데 이 앱을 사용합니다. (밥이니까요. 찾아보세요, John) AI도 나에게 말을 많이 한다. 나는 내가 전화를 걸 때마다 내 욕설을 빛나는 피드백으로 받아들이는 생명 없는 AI 접수원과 연결되는 디스토피아적인 트루먼 쇼에 살고 있다고 확신합니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
   "source": "TechJunkie",
   "link": "https://www.techjunkie.com/fdm-vs-resin-3d-printers-choosing-for-miniatures-and-functional-parts/",
   "pubDate": "Wed, 23 Dec 2026 01:58:01 +0000",
@@ -25,6 +43,24 @@
   "title_ko": "FDM 대 레진 3D 프린터: 소형 및 기능성 부품 선택",
   "summary_ko": "미니어처의 작은 디테일 때문에 프린트하고 싶다면 레진을 선택하세요. 기능적인 부분의 경우, 사용하기 전에 정확한 재료와 디자인을 용도에 맞게 일치시키세요. 새로운 피규어 세트와 토큰 트레이가 필요한 보드 게임 세트를 생각해 보세요.",
   "feed": "https://www.techjunkie.com/feed/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/clickup-vs-asana",
+  "pubDate": "Wed, 23 Dec 2026 00:00:00 +0000",
+  "title_orig": "ClickUp vs. Asana: Which project management software should you use? [2027]",
+  "title_ko": "ClickUp vs. Asana: 어떤 프로젝트 관리 소프트웨어를 사용해야 합니까? [2027]",
+  "summary_ko": "ClickUp은 오랫동안 \"만능 앱\"으로 브랜드화되어 왔으며 요즘에는 프로젝트 관리부터 화상 통화까지 모든 것을 수행하는 100개 이상의 제품을 보유하고 있습니다. 한편 Asana는 항상 심층적인 프로젝트 관리에 더 중점을 두었습니다. 당신이 진지한 프로젝트 관리자이고 구조화된 환경을 선호한다면 Asana가 당신을 위해 만들어졌습니다. 올인원 제품을 찾고 계시다면",
+  "feed": "https://zapier.com/blog/feeds/latest/"
+ },
+ {
+  "source": "Zapier",
+  "link": "https://zapier.com/blog/mcp-vs-cli",
+  "pubDate": "Wed, 23 Dec 2026 00:00:00 +0000",
+  "title_orig": "MCP vs. CLI: What's the difference?",
+  "title_ko": "MCP 대 CLI: 차이점은 무엇입니까?",
+  "summary_ko": "검은 화면에 깜박이는 커서는 제가 생각하는 환영받는 장소가 아닙니다. 그러나 AI 에이전트는 이제 나를 위해 명령을 작성하고 실행할 수 있으며, 이는 내가 (말 그대로) 어두운 코드 세계로 모험을 떠날 수 있도록 용기를 주었습니다. 이것이 제가 MCP와 MCP의 교차점에 있는 제 자신을 발견한 방법입니다.",
+  "feed": "https://zapier.com/blog/feeds/latest/"
  },
  {
   "source": "Zapier",
@@ -1762,41 +1798,5 @@
   "title_ko": "회계법인 AI 정책 템플릿(무료 다운로드 + 사용자 정의 방법)",
   "summary_ko": "회계 회사를 위한 AI 정책 템플릿은 팀에서 사용할 수 있는 AI 도구, 여기에 들어갈 수 있는 클라이언트 데이터, AI 출력이 클라이언트에 도달하기 전에 검토하는 사람, AI 사용에 대해 공개하는 내용을 설정하는 즉시 사용자 정의 가능한 문서입니다. 즉, 서면으로 작성된 AI 정책이 필요합니다. 회계법인의 AI 정책이 바로 그것이다.",
   "feed": "https://financial-cents.com/resources/articles/feed/"
- },
- {
-  "source": "TechJunkie",
-  "link": "https://www.techjunkie.com/how-to-use-an-old-laptop-as-a-game-server/",
-  "pubDate": "Wed, 18 Nov 2026 13:00:00 +0000",
-  "title_orig": "How to Use an Old Laptop as a Game Server",
-  "title_ko": "오래된 노트북을 게임 서버로 사용하는 방법",
-  "summary_ko": "당신이 게이머라면 오래된 노트북을 버리는 것에 대해 다시 한번 생각해 보십시오. RAM이 3GB에 불과하더라도 오래된 노트북을 Minecraft 및 Counter-Strike와 같은 게임용 게임 서버로 사용할 수 있습니다. 이전 시스템에서 필요한 성능을 얻으려면 일반적으로 Linux를 설치해야 하지만 말처럼 복잡하지는 않습니다.",
-  "feed": "https://www.techjunkie.com/feed/"
- },
- {
-  "source": "note",
-  "link": "https://note.com/amy_art/n/n0c84e2c40eac",
-  "pubDate": "Wed, 18 Nov 2026 21:08:20 +0900",
-  "title_orig": "夜の常設展示室―国立西洋美術館",
-  "title_ko": "밤의 상설 전시실-국립 서양 미술관",
-  "summary_ko": "우에노의 국립 서양 미술관은 금요일·토요일만 20시까지 개관하고 있다. 19시를 돌면 무렵에는 기획전에 활기가 남는 곳, 상설전 쪽은 한산으로 온다. 멀리 보면, 미술관 내의 기둥이나 창이 이루는 형태가 그림 속에 연속되어 있는 것처럼 보인다.",
-  "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "note",
-  "link": "https://note.com/yamarcpn/n/nb4bdf819b911",
-  "pubDate": "Wed, 18 Nov 2026 20:45:40 +0900",
-  "title_orig": "【レシピ】鶏とほうれん草のドリア風と闇に消えた髪の重さ",
-  "title_ko": "【레시피】닭과 시금치의 도리아풍과 어둠에 사라진 머리카락의 무게",
-  "summary_ko": "지난 주, 머리카락을 푹 잘랐어요. 가슴이 숨길 정도의 길이에서 어깨 위까지 30㎝까지는 가지 않지만, 25㎝는 자른 것입니다. 나 「… 실연…",
-  "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "note",
-  "link": "https://note.com/narukaze_umibe/n/n2e52867f1580",
-  "pubDate": "Wed, 18 Nov 2026 20:08:54 +0900",
-  "title_orig": "「デザイン」を買った話",
-  "title_ko": "\"디자인\"을 샀던 이야기",
-  "summary_ko": "지난달, 문후리에 갔다. 전회와 달리 다소는 마음이 알고 있다고 타카를 묶어 15시경에 회장으로 향했다. 그리고 그것이 큰 실수였습니다.",
-  "feed": "https://note.com/recommend/rss"
  }
 ]
