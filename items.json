@@ -18,6 +18,15 @@
   "feed": "https://financial-cents.com/resources/articles/feed/"
  },
  {
+  "source": "Wiley",
+  "link": "https://onlinelibrary.wiley.com/doi/10.1111/jbfa.70099?af=R",
+  "pubDate": "Wed, 23 Dec 2026 02:10:58 -0800",
+  "title_orig": "Equity Issuance and Cash Savings: The Priming‐the‐Pump View",
+  "title_ko": "주식 발행 및 현금 절감: 펌프 프라이밍 관점",
+  "summary_ko": "기업은 주식발행을 통해 현금보유액을 실질적으로 늘릴 수 있습니다. 발행인의 연도 발행으로 인한 현금 절감 척도인 평균 현금 저축률을 사용하여 주식 발행인이 급속한 성장을 예상하여 현금을 축적한다는 사실을 발견했습니다. 구체적으로, 주식 발행자의 현금 절감 규모는 성장 기회(시장 대 장부가 비율로 측정)와 양의 상관관계가 있으며, 현금 절감액이 높을수록 발행 후 회사 성장이 빨라집니다.",
+  "feed": "http://onlinelibrary.wiley.com/rss/journal/10.1111/(ISSN)1468-5957"
+ },
+ {
   "source": "Zapier",
   "link": "https://zapier.com/blog/it-automation-software",
   "pubDate": "Wed, 23 Dec 2026 05:00:00 +0000",
@@ -1789,14 +1798,5 @@
   "title_ko": "【시마네 여자 블로그】 「자, 뭐하자?」에서 시작된, 나의 시마네 생활",
   "summary_ko": "처음 이주한 지역은 운남시였습니다. 2년째가 되어, 「그럼 뭐하자… … ? 그런 생각으로부터 도전을 결의했습니다.",
   "feed": "https://note.com/recommend/rss"
- },
- {
-  "source": "Financial-cents",
-  "link": "https://financial-cents.com/resources/articles/ai-policy-template-accounting-firms/",
-  "pubDate": "Wed, 18 Nov 2026 18:08:16 +0000",
-  "title_orig": "AI Policy Template for Accounting Firms (Free Download + How to Customize It)",
-  "title_ko": "회계법인 AI 정책 템플릿(무료 다운로드 + 사용자 정의 방법)",
-  "summary_ko": "회계 회사를 위한 AI 정책 템플릿은 팀에서 사용할 수 있는 AI 도구, 여기에 들어갈 수 있는 클라이언트 데이터, AI 출력이 클라이언트에 도달하기 전에 검토하는 사람, AI 사용에 대해 공개하는 내용을 설정하는 즉시 사용자 정의 가능한 문서입니다. 즉, 서면으로 작성된 AI 정책이 필요합니다. 회계법인의 AI 정책이 바로 그것이다.",
-  "feed": "https://financial-cents.com/resources/articles/feed/"
  }
 ]
