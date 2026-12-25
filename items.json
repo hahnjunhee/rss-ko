@@ -9,6 +9,15 @@
   "feed": "https://zapier.com/blog/feeds/latest/"
  },
  {
+  "source": "TechJunkie",
+  "link": "https://www.techjunkie.com/how-to-fix-0x800f0993-windows-update-error/",
+  "pubDate": "Wed, 23 Dec 2026 13:00:00 +0000",
+  "title_orig": "How to Fix 0x800f0993 Windows Update Error",
+  "title_ko": "0x800f0993 Windows 업데이트 오류를 수정하는 방법",
+  "summary_ko": "Windows 업데이트에는 모든 파일이 전부 포함되어 있지 않습니다. 해당 소스 파일 중 일부가 누락되거나 손상된 경우 Windows 오류 0x800f0993, 기술적으로 \"PSFX_E_REBASE_HYDRATION_CANDIDATES_MISSING\"이 나타납니다. 1단계.",
+  "feed": "https://www.techjunkie.com/feed/"
+ },
+ {
   "source": "Financial-cents",
   "link": "https://financial-cents.com/resources/articles/switching-accounting-software/",
   "pubDate": "Wed, 23 Dec 2026 11:35:49 +0000",
@@ -1789,14 +1798,5 @@
   "title_ko": "실무자동화를 위한 AI 활용 ⑥ - 스킬(Skills) (2)",
   "summary_ko": "이재현 공인회계사 지난 ⑤편에서는 AI 에이전트에게 일을 맡기려면 판단의 근거인 컨텍스트, 반복을 고정하는 코드, 그리고 둘을 이어 업무 절차를 지시하는 프롬프트가 필요하고, 이 세 가지를 하나의 패키지로 묶은 스킬이라는 도구를 살펴보았습니다. 이번 ⑥편에서는 스킬을 실제로 써 보고 직접 만들어 보겠습니다. 스킬 등록하기 ⑤편에서 스킬을 기본 내장 스킬, 앤트로픽 공식 스킬, 커스텀 스킬로 나눠 소개했습니다.",
   "feed": "https://cdn.news.kicpa.or.kr/rss/gn_rss_allArticle.xml"
- },
- {
-  "source": "note",
-  "link": "https://note.com/shimane_uiturn/n/n70509918f241",
-  "pubDate": "Thu, 19 Nov 2026 08:50:38 +0900",
-  "title_orig": "【しまね女子ブログ】「さて、何しよう？」から始まった、私の島根暮らし",
-  "title_ko": "【시마네 여자 블로그】 「자, 뭐하자?」에서 시작된, 나의 시마네 생활",
-  "summary_ko": "처음 이주한 지역은 운남시였습니다. 2년째가 되어, 「그럼 뭐하자… … ? 그런 생각으로부터 도전을 결의했습니다.",
-  "feed": "https://note.com/recommend/rss"
  }
 ]
