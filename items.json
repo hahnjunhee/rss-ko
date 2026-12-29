@@ -9,6 +9,24 @@
   "feed": "https://zapier.com/blog/feeds/latest/"
  },
  {
+  "source": "Financial-cents",
+  "link": "https://financial-cents.com/resources/articles/practice-cs-alternatives/",
+  "pubDate": "Mon, 28 Dec 2026 16:31:35 +0000",
+  "title_orig": "7 Best Practice CS Alternatives for Accounting Firms [2027]",
+  "title_ko": "회계법인을 위한 7가지 모범 사례 CS 대안 [2027]",
+  "summary_ko": "한동안 Practice CS를 사용해 본 적이 있다면 그것이 중요한 부분에서 확실하다는 것을 알 것입니다. 그런 다음 결합해야 하는 다른 제품이 있습니다. 포털용 NetClient CS, 문서용 FileCabinet CS, 서명용 SafeSend 및 일부 회사의 경우 결제용 CPACharge가 있으며 각각 고유한 로그인 및 구독 비용이 있습니다. Thomson Reuters는 2027년 12월 31일 이후 FileCabinet CS에 대한 업데이트 및 지원을 종료합니다.",
+  "feed": "https://financial-cents.com/resources/articles/feed/"
+ },
+ {
+  "source": "Wiley",
+  "link": "https://onlinelibrary.wiley.com/doi/10.1111/jbfa.70106?af=R",
+  "pubDate": "Sun, 27 Dec 2026 21:47:44 -0800",
+  "title_orig": "Distracted Banks and Corporate Bond Pricing",
+  "title_ko": "주의가 산만해진 은행과 회사채 가격",
+  "summary_ko": "우리는 은행의 모니터링 역할과 인증 역할을 분리하여 은행의 관심 감소가 회사채 시장에 부정적인 외부 효과를 발생시킨다는 사실을 발견했습니다. 주의가 산만한 은행 대출 기관이 있는 기업은 특히 채무 불이행 위험과 정보 비대칭이 높을 때 신용 스프레드가 더 높습니다.",
+  "feed": "http://onlinelibrary.wiley.com/rss/journal/10.1111/(ISSN)1468-5957"
+ },
+ {
   "source": "TechJunkie",
   "link": "https://www.techjunkie.com/how-mobile-apps-simplify-everyday-money-management/",
   "pubDate": "Sun, 27 Dec 2026 17:36:52 +0000",
@@ -1779,24 +1797,6 @@
   "title_orig": "How to automate WhatsApp Business with your AI agent and Zapier",
   "title_ko": "AI 에이전트와 Zapier를 사용하여 WhatsApp Business를 자동화하는 방법",
   "summary_ko": "고객이 WhatsApp Business 번호로 메시지를 보냅니다. AI 비서가 완벽한 답장을 하는 데 도움을 줄 수 있지만 채팅이 종료되면 리드는 여전히 CRM에 기록되어야 하고 티켓은 여전히 열려야 하며 확인 메시지도 보내야 합니다. Zapier를 AI 비서와 연결하고 메시지, 주문 또는 예약이 들어오면 어떤 일이 발생해야 하는지 설명하고 에이전트가 이를 구축합니다.",
-  "feed": "https://zapier.com/blog/feeds/latest/"
- },
- {
-  "source": "Zapier",
-  "link": "https://zapier.com/blog/automate-spotify",
-  "pubDate": "Thu, 19 Nov 2026 05:00:00 +0000",
-  "title_orig": "4 ways to automate Spotify with Zapier",
-  "title_ko": "Zapier로 Spotify를 자동화하는 4가지 방법",
-  "summary_ko": "AI 도우미는 자동차 여행 재생 목록을 구성하거나 좋아하는 아티스트를 알려줄 수 있습니다. 차에서 좋아한 노래는 여전히 올바른 재생 목록에 넣어야 하고, 청취 기록은 Spotify 내부에 잠겨 있어야 하며, 방금 공유 재생 목록에 추가한 트랙은 여전히 발표해야 합니다. Claude, ChatGPT 또는 Cursor에 Zapier를 추가하고 음악에 어떤 일이 일어나야 하는지 설명하세요.",
-  "feed": "https://zapier.com/blog/feeds/latest/"
- },
- {
-  "source": "Zapier",
-  "link": "https://zapier.com/blog/why-you-should-ditch-spreadsheets",
-  "pubDate": "Thu, 19 Nov 2026 05:00:00 +0000",
-  "title_orig": "Why you should ditch spreadsheets for Tables",
-  "title_ko": "테이블용 스프레드시트를 버려야 하는 이유",
-  "summary_ko": "정보를 저장하기 위해 일반 스프레드시트(예: Google Sheets 또는 Excel)를 사용하십니까? 예를 들어 복사하여 붙여넣지 않고도 스프레드시트의 데이터를 다른 앱으로 더 쉽게 이동할 수 있는 방법이 필요할 수 있습니다. 대부분의 스프레드시트는 기본적으로 자동화되도록 설계되지 않았으므로 장애물에 부딪히기 쉽습니다.",
   "feed": "https://zapier.com/blog/feeds/latest/"
  }
 ]
