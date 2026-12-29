@@ -6,7 +6,7 @@
 <atom:link href="https://hahnjunhee.github.io/rss-ko/feed.xml" rel="self" type="application/rss+xml"/>
 <description>외국어 RSS 피드를 한글 제목·요약으로 통합한 피드</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 04:37:01 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 13:26:46 +0000</lastBuildDate>
 <item>
 <title>[Zapier] Superhuman Docs(이전 Coda) vs. Notion: 어느 것이 가장 좋나요? [2026]</title>
 <link>https://zapier.com/blog/coda-vs-notion</link>
@@ -62,6 +62,13 @@
 <guid isPermaLink="true">https://me.shtelo.org/2026/12/week-1223/</guid>
 <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
 <description>&lt;p&gt;(피드에 본문이 없어 제목만 번역했습니다)&lt;/p&gt;&lt;p&gt;원제: 12월 4주차 회고: 지속가능성 2026-12-27&lt;br/&gt;출처: Shtelo&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fmy-claude.hahnjunhee.workers.dev%2Frssmaker%2Ffeed%3Furl%3Dhttps%253A%252F%252Fme.shtelo.org%252F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[TechJunkie] Windows 11에서 모든 파일과 이미지가 EXE 파일로 변환되었습니다: 해야 할 일</title>
+<link>https://www.techjunkie.com/all-files-and-images-turned-into-exe-files-on-windows-11-what-to-do/</link>
+<guid isPermaLink="true">https://www.techjunkie.com/all-files-and-images-turned-into-exe-files-on-windows-11-what-to-do/</guid>
+<pubDate>Fri, 25 Dec 2026 13:00:00 +0000</pubDate>
+<description>&lt;p&gt;Windows에서 파일이 .exe로 변환된 경우 실수로 PC에 맬웨어를 다운로드했거나 활성화했을 가능성이 있습니다. 가장 일반적인 &amp;quot;.exe 바이러스&amp;quot;는 USB 드라이브를 통해 확산되며 파일에서 운영 체제로 전달된 다음 컴퓨터에 연결된 다른 USB 드라이브로 전달됩니다. &amp;quot;설정&amp;quot;(&amp;quot;Win + I&amp;quot;)을 열고 &amp;quot;개인 정보 보호 및 보안&amp;quot;으로 이동합니다. 2단계.&lt;/p&gt;&lt;p&gt;원제: All Files and Images Turned Into EXE Files on Windows 11: What to Do&lt;br/&gt;출처: TechJunkie&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fwww.techjunkie.com%2Ffeed%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>[TechJunkie] 0x800f0993 Windows 업데이트 오류를 수정하는 방법</title>
@@ -1399,13 +1406,6 @@
 <guid isPermaLink="true">https://zapier.com/blog/automate-notion</guid>
 <pubDate>Thu, 19 Nov 2026 05:00:00 +0000</pubDate>
 <description>&lt;p&gt;Notion은 프로젝트, 메모 및 데이터베이스에 집을 제공합니다. 마찬가지로 중요한 것은 Notion에서 벗어나 사용하는 다른 모든 앱에 적용하는 것입니다. 이 모든 것을 처리하는 가장 쉬운 방법은 이미 사용하고 있는 AI 도구 내부에서 Notion을 자동화하는 것입니다.&lt;/p&gt;&lt;p&gt;원제: How to automate Notion with your AI agent and Zapier&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Zapier] AI 에이전트와 Zapier를 사용하여 WhatsApp Business를 자동화하는 방법</title>
-<link>https://zapier.com/blog/automate-whatsapp-business</link>
-<guid isPermaLink="true">https://zapier.com/blog/automate-whatsapp-business</guid>
-<pubDate>Thu, 19 Nov 2026 05:00:00 +0000</pubDate>
-<description>&lt;p&gt;고객이 WhatsApp Business 번호로 메시지를 보냅니다. AI 비서가 완벽한 답장을 하는 데 도움을 줄 수 있지만 채팅이 종료되면 리드는 여전히 CRM에 기록되어야 하고 티켓은 여전히 열려야 하며 확인 메시지도 보내야 합니다. Zapier를 AI 비서와 연결하고 메시지, 주문 또는 예약이 들어오면 어떤 일이 발생해야 하는지 설명하고 에이전트가 이를 구축합니다.&lt;/p&gt;&lt;p&gt;원제: How to automate WhatsApp Business with your AI agent and Zapier&lt;br/&gt;출처: Zapier&lt;br/&gt;&lt;a href=&quot;https://github.com/hahnjunhee/rss-ko/issues/new?title=%EA%B5%AC%EB%8F%85%20%EC%B7%A8%EC%86%8C%3A%20https%3A%2F%2Fzapier.com%2Fblog%2Ffeeds%2Flatest%2F&amp;amp;body=%EC%95%84%EB%9E%98%20Submit%20new%20issue%EB%A5%BC%20%EB%88%84%EB%A5%B4%EB%A9%B4%20feeds.txt%EC%97%90%EC%84%9C%20%EC%9D%B4%20%ED%94%BC%EB%93%9C%EB%A5%BC%20%EB%B9%BC%EA%B3%A0%20%EC%9D%B4%EC%8A%88%EB%A5%BC%20%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C%20%EB%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4.&quot;&gt;이 출처 구독 취소&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

@@ -73,6 +73,15 @@
  },
  {
   "source": "TechJunkie",
+  "link": "https://www.techjunkie.com/all-files-and-images-turned-into-exe-files-on-windows-11-what-to-do/",
+  "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000",
+  "title_orig": "All Files and Images Turned Into EXE Files on Windows 11: What to Do",
+  "title_ko": "Windows 11에서 모든 파일과 이미지가 EXE 파일로 변환되었습니다: 해야 할 일",
+  "summary_ko": "Windows에서 파일이 .exe로 변환된 경우 실수로 PC에 맬웨어를 다운로드했거나 활성화했을 가능성이 있습니다. 가장 일반적인 \".exe 바이러스\"는 USB 드라이브를 통해 확산되며 파일에서 운영 체제로 전달된 다음 컴퓨터에 연결된 다른 USB 드라이브로 전달됩니다. \"설정\"(\"Win + I\")을 열고 \"개인 정보 보호 및 보안\"으로 이동합니다. 2단계.",
+  "feed": "https://www.techjunkie.com/feed/"
+ },
+ {
+  "source": "TechJunkie",
   "link": "https://www.techjunkie.com/how-to-fix-0x800f0993-windows-update-error/",
   "pubDate": "Wed, 23 Dec 2026 13:00:00 +0000",
   "title_orig": "How to Fix 0x800f0993 Windows Update Error",
@@ -1788,15 +1797,6 @@
   "title_orig": "How to automate Notion with your AI agent and Zapier",
   "title_ko": "AI 에이전트와 Zapier를 사용하여 Notion을 자동화하는 방법",
   "summary_ko": "Notion은 프로젝트, 메모 및 데이터베이스에 집을 제공합니다. 마찬가지로 중요한 것은 Notion에서 벗어나 사용하는 다른 모든 앱에 적용하는 것입니다. 이 모든 것을 처리하는 가장 쉬운 방법은 이미 사용하고 있는 AI 도구 내부에서 Notion을 자동화하는 것입니다.",
-  "feed": "https://zapier.com/blog/feeds/latest/"
- },
- {
-  "source": "Zapier",
-  "link": "https://zapier.com/blog/automate-whatsapp-business",
-  "pubDate": "Thu, 19 Nov 2026 05:00:00 +0000",
-  "title_orig": "How to automate WhatsApp Business with your AI agent and Zapier",
-  "title_ko": "AI 에이전트와 Zapier를 사용하여 WhatsApp Business를 자동화하는 방법",
-  "summary_ko": "고객이 WhatsApp Business 번호로 메시지를 보냅니다. AI 비서가 완벽한 답장을 하는 데 도움을 줄 수 있지만 채팅이 종료되면 리드는 여전히 CRM에 기록되어야 하고 티켓은 여전히 열려야 하며 확인 메시지도 보내야 합니다. Zapier를 AI 비서와 연결하고 메시지, 주문 또는 예약이 들어오면 어떤 일이 발생해야 하는지 설명하고 에이전트가 이를 구축합니다.",
   "feed": "https://zapier.com/blog/feeds/latest/"
  }
 ]
