@@ -9,6 +9,15 @@
   "feed": "https://zapier.com/blog/feeds/latest/"
  },
  {
+  "source": "TechJunkie",
+  "link": "https://www.techjunkie.com/what-makes-a-good-browser-gaming-site-5-things-to-check-before-you-play/",
+  "pubDate": "Wed, 30 Dec 2026 00:34:02 +0000",
+  "title_orig": "What Makes a Good Browser Gaming Site? 5 Things to Check Before You Play",
+  "title_ko": "좋은 브라우저 게임 사이트란 무엇입니까? 플레이하기 전에 확인해야 할 5가지 사항",
+  "summary_ko": "브라우저에서 게임을 검색하면 어수선한 포털, 깨진 썸네일, 오해의 소지가 있는 광고 버튼을 자주 발견하게 됩니다. 최신 HTML5 및 WebGL 타이틀은 기본적으로 Chrome, Edge 및 Safari에서 실행되지만 경험은 여전히 이를 호스팅하는 브라우저 게임 사이트에 따라 많이 달라집니다. 브라우저 게임 사이트에서 도우미 앱을 설치하라는 메시지를 표시하거나 게임 캔버스를 표시하기 전에 팝언더 탭을 열면 해당 사이트를 닫고 계속 진행하세요.",
+  "feed": "https://www.techjunkie.com/feed/"
+ },
+ {
   "source": "Financial-cents",
   "link": "https://financial-cents.com/resources/articles/practice-cs-alternatives/",
   "pubDate": "Mon, 28 Dec 2026 16:31:35 +0000",
@@ -1789,14 +1798,5 @@
   "title_ko": "얽히고설킨 전선 정비한다…중소도시 10곳에 200억원",
   "summary_ko": "[연합뉴스 자료사진] (서울=연합뉴스) 박형빈 기자 = 과학기술정보통신부는 인구 50만명 이하 기초자치단체를 대상으로 오는 20일부터 다음 달 4일까지 '2027년도 공중케이블 정비사업' 참여를 공개 모집한다고 19일 밝혔다. 이번 공모는 그동안 인구 50만명 이상 대도시를 중심으로 추진해 온 공중케이블 정비사업을 중소도시로 확대하기 위한 것이다. 내년에는 총 200억원 규모로 10개 지역에 각각 20억원 상당의 정비를 지원한다.",
   "feed": "https://cdn.news.kicpa.or.kr/rss/gn_rss_allArticle.xml"
- },
- {
-  "source": "Zapier",
-  "link": "https://zapier.com/blog/automate-notion",
-  "pubDate": "Thu, 19 Nov 2026 05:00:00 +0000",
-  "title_orig": "How to automate Notion with your AI agent and Zapier",
-  "title_ko": "AI 에이전트와 Zapier를 사용하여 Notion을 자동화하는 방법",
-  "summary_ko": "Notion은 프로젝트, 메모 및 데이터베이스에 집을 제공합니다. 마찬가지로 중요한 것은 Notion에서 벗어나 사용하는 다른 모든 앱에 적용하는 것입니다. 이 모든 것을 처리하는 가장 쉬운 방법은 이미 사용하고 있는 AI 도구 내부에서 Notion을 자동화하는 것입니다.",
-  "feed": "https://zapier.com/blog/feeds/latest/"
  }
 ]
