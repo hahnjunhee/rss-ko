@@ -9,6 +9,33 @@
   "feed": "https://zapier.com/blog/feeds/latest/"
  },
  {
+  "source": "Shtelo",
+  "link": "https://me.shtelo.org/2026/12/person-of-the-year/",
+  "pubDate": "Wed, 30 Dec 2026 15:00:00 +0000",
+  "title_orig": "2026년의 인물: ChatGPT 2026-12-31",
+  "title_ko": "2026년의 인물: ChatGPT 2026-12-31",
+  "summary_ko": "(피드에 본문이 없어 제목만 번역했습니다)",
+  "feed": "https://my-claude.hahnjunhee.workers.dev/rssmaker/feed?url=https%3A%2F%2Fme.shtelo.org%2F"
+ },
+ {
+  "source": "Shtelo",
+  "link": "https://me.shtelo.org/2026/12/person-of-the-month/",
+  "pubDate": "Wed, 30 Dec 2026 15:00:00 +0000",
+  "title_orig": "2026년 12월의 인물: 이다음 2026-12-31",
+  "title_ko": "2026년 12월의 인물: 이다음 2026-12-31",
+  "summary_ko": "(피드에 본문이 없어 제목만 번역했습니다)",
+  "feed": "https://my-claude.hahnjunhee.workers.dev/rssmaker/feed?url=https%3A%2F%2Fme.shtelo.org%2F"
+ },
+ {
+  "source": "TechJunkie",
+  "link": "https://www.techjunkie.com/how-to-fix-files-not-showing-on-external-hard-drive-on-windows-11/",
+  "pubDate": "Wed, 30 Dec 2026 13:00:00 +0000",
+  "title_orig": "How to Fix Files Not Showing on External Hard Drive on",
+  "title_ko": "외장 하드 드라이브에 표시되지 않는 파일을 수정하는 방법",
+  "summary_ko": "외부 저장소에 표시되지 않는 파일이 항상 삭제되었음을 의미하는 것은 아닙니다. 숨겨져 있거나 Windows가 드라이브를 제대로 읽을 수 없는 경우가 많습니다. 파일이 여전히 누락된 경우 드라이브를 다른 컴퓨터에 연결하십시오.",
+  "feed": "https://www.techjunkie.com/feed/"
+ },
+ {
   "source": "TechJunkie",
   "link": "https://www.techjunkie.com/what-makes-a-good-browser-gaming-site-5-things-to-check-before-you-play/",
   "pubDate": "Wed, 30 Dec 2026 00:34:02 +0000",
@@ -1770,33 +1797,6 @@
   "title_orig": "먼저 와서 기다린 푸틴…트럼프 \"훌륭한 성과 많이 나올 것\"",
   "title_ko": "먼저 와서 기다린 푸틴…트럼프 \"훌륭한 성과 많이 나올 것\"",
   "summary_ko": "재판매 및 DB 금지] (선전·워싱턴=연합뉴스) 이유미 백나리 특파원 = 도널드 트럼프 미국 대통령은 19일(현지시간) 아시아태평양경제협력체(APEC) 정상회의가 열리고 있는 중국 선전에서 블라디미르 푸틴 러시아 대통령과 약식 회담을 했다. 트럼프 대통령은 푸틴 대통령과 나란히 서서 \"우리는 회담을 고대하고 있다. 공개된 영상에 따르면 푸틴 대통령은 회담장에 먼저 와 트럼프 대통령을 기다렸다.",
-  "feed": "https://cdn.news.kicpa.or.kr/rss/gn_rss_allArticle.xml"
- },
- {
-  "source": "Or",
-  "link": "https://news.kicpa.or.kr/news/articleView.html?idxno=4336",
-  "pubDate": "Thu, 19 Nov 2026 14:03:49 +0900",
-  "title_orig": "3년간 1조 쌓인 미청구 보험금 찾아준다…23일부터 5세대 할인",
-  "title_ko": "3년간 1조 쌓인 미청구 보험금 찾아준다…23일부터 5세대 할인",
-  "summary_ko": "(서울=연합뉴스) 배영경 강수련 기자 = 최근 3년간 1조원 규모로 쌓인 미청구 실손보험금을 찾아 '실손24'을 통해 알려주고 바로 청구까지 할 수 있게 하는 서비스가 내년 1분기 도입된다. 5세대 실손보험 갈아타기 할인 제도도 23일부터 시행된다. 재판매 및 DB 금지] ◇ 실손24앱서 미청구 실손보험금 안내…작년만 3천400억·3년간 1조 금융위원회는 19일 오후 손해보험협회에서 신진창 부위원장 주재로 실손보험 점검회의를 하고 이 같은 방안을 공개했다.",
-  "feed": "https://cdn.news.kicpa.or.kr/rss/gn_rss_allArticle.xml"
- },
- {
-  "source": "Or",
-  "link": "https://news.kicpa.or.kr/news/articleView.html?idxno=4335",
-  "pubDate": "Thu, 19 Nov 2026 14:01:16 +0900",
-  "title_orig": "금감원, 8기 옴부즈맨 위촉…불합리한 금융 관행 개선",
-  "title_ko": "금감원, 8기 옴부즈맨 위촉…불합리한 금융 관행 개선",
-  "summary_ko": "작성 김선영(미디어랩)] (서울=연합뉴스) 강류나 기자 = 금융감독원이 소비자 보호 경험과 금융 전문성을 갖춘 외부 전문가 5명을 8기 옴부즈맨으로 위촉한다고 19일 밝혔다. 금감원은 \"소비자 보호 활동 경력과 분야별 전문성을 함께 고려했다\"며 \"각 분야의 전문성과 현장 경험을 바탕으로 금융 소비자의 불편과 금융 현장의 애로사항을 살펴보고, 불합리한 제도와 관행 개선에 기여하길 바란다\"고 밝혔다. 금감원 옴부즈맨 제도는 금융 감독 업무를 개선하고 금융 소비자 권익을 보호하기 위해 2009년 도입됐다.",
-  "feed": "https://cdn.news.kicpa.or.kr/rss/gn_rss_allArticle.xml"
- },
- {
-  "source": "Or",
-  "link": "https://news.kicpa.or.kr/news/articleView.html?idxno=4334",
-  "pubDate": "Thu, 19 Nov 2026 14:00:13 +0900",
-  "title_orig": "얽히고설킨 전선 정비한다…중소도시 10곳에 200억원",
-  "title_ko": "얽히고설킨 전선 정비한다…중소도시 10곳에 200억원",
-  "summary_ko": "[연합뉴스 자료사진] (서울=연합뉴스) 박형빈 기자 = 과학기술정보통신부는 인구 50만명 이하 기초자치단체를 대상으로 오는 20일부터 다음 달 4일까지 '2027년도 공중케이블 정비사업' 참여를 공개 모집한다고 19일 밝혔다. 이번 공모는 그동안 인구 50만명 이상 대도시를 중심으로 추진해 온 공중케이블 정비사업을 중소도시로 확대하기 위한 것이다. 내년에는 총 200억원 규모로 10개 지역에 각각 20억원 상당의 정비를 지원한다.",
   "feed": "https://cdn.news.kicpa.or.kr/rss/gn_rss_allArticle.xml"
  }
 ]
